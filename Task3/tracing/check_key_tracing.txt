@@ -1,0 +1,1383 @@
+Thread  	Address                 	Instruction                     	Result                                  	
+00005514	.text:check_key         	Memory layout changed: 80 segments	Memory layout changed: 80 segments      	
+00005514	                        	                                	RAX=00007FF72EE4A000 RBX=00007FF72EE4D040 RCX=00007FF72EE4A000 RDX=000002CFDD4A14D0 RSI=0000000000000001 RDI=0000000000000045 RBP=000000ECFD7FFC20 RSP=000000ECFD7FFBE8 R8=000002CFDD4A1DE0 R9=0000000067D90013 R10=0000002CFDD4A27C R11=000002CFDD4A1545 R12=00007FF72EE4D048 R13=000002CFDD4A14D0 R14=0000000000000000 R15=000002CFDD4A1440 EFL=00000202 CS=0033 DS=0000 ES=0000 FS=0053 GS=002B SS=0000 ST0=FFFFFFFFFFFFFFFF ST1=FFFFFFFFFFFFFFFF ST2=FFFFFFFFFFFFFFFF ST3=FFFFFFFFFFFFFFFF ST4=FFFFFFFFFFFFFFFF ST5=FFFFFFFFFFFFFFFF ST6=FFFFFFFFFFFFFFFF ST7=FFFFFFFFFFFFFFFF CTRL=FFFF MM0= MM1= MM2= MM3= MM4= MM5= MM6= MM7= XMM0= XMM1= XMM2= XMM3= XMM4= XMM5= XMM6= XMM7= XMM8= XMM9= XMM10= XMM11= XMM12= XMM13= XMM14= XMM15= MXCSR=FFFFFFFF YMM0= YMM1= YMM2= YMM3= YMM4= YMM5= YMM6= YMM7= YMM8= YMM9= YMM10= YMM11= YMM12= YMM13= YMM14= YMM15=	
+00005514	.text:check_key         	push    rbp                     	RSP=000000ECFD7FFBE0                    	
+00005514	.text:check_key+1       	mov     rbp, rsp                	RBP=000000ECFD7FFBE0                    	
+00005514	.text:check_key+4       	sub     rsp, 20h                	RSP=000000ECFD7FFBC0 PF=1               	
+00005514	.text:check_key+8       	mov     [rbp+key], rcx          	                                        	
+00005514	.text:check_key+C       	mov     [rbp+parts], 1          	                                        	
+00005514	.text:check_key+13      	mov     rax, [rbp+key]          	                                        	
+00005514	.text:check_key+17      	mov     [rbp+p], rax            	                                        	
+00005514	.text:check_key+1B      	jmp     short loc_7FF72EE414C1  	                                        	
+00005514	.text:check_key:loc_7FF72EE414C1	mov     rax, [rbp+p]            	                                        	
+00005514	.text:check_key+35      	movzx   eax, byte ptr [rax]     	RAX=0000000000000041                    	
+00005514	.text:check_key+38      	test    al, al                  	                                        	
+00005514	.text:check_key+3A      	jnz     short loc_7FF72EE414AD  	                                        	
+00005514	.text:check_key:loc_7FF72EE414AD	mov     rax, [rbp+p]            	RAX=00007FF72EE4A000                    	
+00005514	.text:check_key+21      	movzx   eax, byte ptr [rax]     	RAX=0000000000000041                    	
+00005514	.text:check_key+24      	cmp     al, 2Dh ; '-'           	AF=1                                    	
+00005514	.text:check_key+26      	jnz     short loc_7FF72EE414BC  	                                        	
+00005514	.text:check_key:loc_7FF72EE414BC	add     [rbp+p], 1              	PF=0 AF=0                               	
+00005514	.text:check_key:loc_7FF72EE414C1	mov     rax, [rbp+p]            	RAX=00007FF72EE4A001                    	
+00005514	.text:check_key+35      	movzx   eax, byte ptr [rax]     	RAX=0000000000000042                    	
+00005514	.text:check_key+38      	test    al, al                  	PF=1                                    	
+00005514	.text:check_key+3A      	jnz     short loc_7FF72EE414AD  	                                        	
+00005514	.text:check_key:loc_7FF72EE414AD	mov     rax, [rbp+p]            	RAX=00007FF72EE4A001                    	
+00005514	.text:check_key+21      	movzx   eax, byte ptr [rax]     	RAX=0000000000000042                    	
+00005514	.text:check_key+24      	cmp     al, 2Dh ; '-'           	PF=0 AF=1                               	
+00005514	.text:check_key+26      	jnz     short loc_7FF72EE414BC  	                                        	
+00005514	.text:check_key:loc_7FF72EE414BC	add     [rbp+p], 1              	AF=0                                    	
+00005514	.text:check_key:loc_7FF72EE414C1	mov     rax, [rbp+p]            	RAX=00007FF72EE4A002                    	
+00005514	.text:check_key+35      	movzx   eax, byte ptr [rax]     	RAX=0000000000000043                    	
+00005514	.text:check_key+38      	test    al, al                  	                                        	
+00005514	.text:check_key+3A      	jnz     short loc_7FF72EE414AD  	                                        	
+00005514	.text:check_key:loc_7FF72EE414AD	mov     rax, [rbp+p]            	RAX=00007FF72EE4A002                    	
+00005514	.text:check_key+21      	movzx   eax, byte ptr [rax]     	RAX=0000000000000043                    	
+00005514	.text:check_key+24      	cmp     al, 2Dh ; '-'           	AF=1                                    	
+00005514	.text:check_key+26      	jnz     short loc_7FF72EE414BC  	                                        	
+00005514	.text:check_key:loc_7FF72EE414BC	add     [rbp+p], 1              	PF=1 AF=0                               	
+00005514	.text:check_key:loc_7FF72EE414C1	mov     rax, [rbp+p]            	RAX=00007FF72EE4A003                    	
+00005514	.text:check_key+35      	movzx   eax, byte ptr [rax]     	RAX=0000000000000044                    	
+00005514	.text:check_key+38      	test    al, al                  	                                        	
+00005514	.text:check_key+3A      	jnz     short loc_7FF72EE414AD  	                                        	
+00005514	.text:check_key:loc_7FF72EE414AD	mov     rax, [rbp+p]            	RAX=00007FF72EE4A003                    	
+00005514	.text:check_key+21      	movzx   eax, byte ptr [rax]     	RAX=0000000000000044                    	
+00005514	.text:check_key+24      	cmp     al, 2Dh ; '-'           	AF=1                                    	
+00005514	.text:check_key+26      	jnz     short loc_7FF72EE414BC  	                                        	
+00005514	.text:check_key:loc_7FF72EE414BC	add     [rbp+p], 1              	PF=0 AF=0                               	
+00005514	.text:check_key:loc_7FF72EE414C1	mov     rax, [rbp+p]            	RAX=00007FF72EE4A004                    	
+00005514	.text:check_key+35      	movzx   eax, byte ptr [rax]     	RAX=000000000000002D                    	
+00005514	.text:check_key+38      	test    al, al                  	PF=1                                    	
+00005514	.text:check_key+3A      	jnz     short loc_7FF72EE414AD  	                                        	
+00005514	.text:check_key:loc_7FF72EE414AD	mov     rax, [rbp+p]            	RAX=00007FF72EE4A004                    	
+00005514	.text:check_key+21      	movzx   eax, byte ptr [rax]     	RAX=000000000000002D                    	
+00005514	.text:check_key+24      	cmp     al, 2Dh ; '-'           	ZF=1                                    	
+00005514	.text:check_key+26      	jnz     short loc_7FF72EE414BC  	                                        	
+00005514	.text:check_key+28      	add     [rbp+parts], 1          	PF=0 ZF=0                               	
+00005514	.text:check_key:loc_7FF72EE414BC	add     [rbp+p], 1              	PF=1                                    	
+00005514	.text:check_key:loc_7FF72EE414C1	mov     rax, [rbp+p]            	RAX=00007FF72EE4A005                    	
+00005514	.text:check_key+35      	movzx   eax, byte ptr [rax]     	RAX=0000000000000031                    	
+00005514	.text:check_key+38      	test    al, al                  	PF=0                                    	
+00005514	.text:check_key+3A      	jnz     short loc_7FF72EE414AD  	                                        	
+00005514	.text:check_key:loc_7FF72EE414AD	mov     rax, [rbp+p]            	RAX=00007FF72EE4A005                    	
+00005514	.text:check_key+21      	movzx   eax, byte ptr [rax]     	RAX=0000000000000031                    	
+00005514	.text:check_key+24      	cmp     al, 2Dh ; '-'           	AF=1                                    	
+00005514	.text:check_key+26      	jnz     short loc_7FF72EE414BC  	                                        	
+00005514	.text:check_key:loc_7FF72EE414BC	add     [rbp+p], 1              	PF=1 AF=0                               	
+00005514	.text:check_key:loc_7FF72EE414C1	mov     rax, [rbp+p]            	RAX=00007FF72EE4A006                    	
+00005514	.text:check_key+35      	movzx   eax, byte ptr [rax]     	RAX=0000000000000032                    	
+00005514	.text:check_key+38      	test    al, al                  	PF=0                                    	
+00005514	.text:check_key+3A      	jnz     short loc_7FF72EE414AD  	                                        	
+00005514	.text:check_key:loc_7FF72EE414AD	mov     rax, [rbp+p]            	RAX=00007FF72EE4A006                    	
+00005514	.text:check_key+21      	movzx   eax, byte ptr [rax]     	RAX=0000000000000032                    	
+00005514	.text:check_key+24      	cmp     al, 2Dh ; '-'           	PF=1 AF=1                               	
+00005514	.text:check_key+26      	jnz     short loc_7FF72EE414BC  	                                        	
+00005514	.text:check_key:loc_7FF72EE414BC	add     [rbp+p], 1              	PF=0 AF=0                               	
+00005514	.text:check_key:loc_7FF72EE414C1	mov     rax, [rbp+p]            	RAX=00007FF72EE4A007                    	
+00005514	.text:check_key+35      	movzx   eax, byte ptr [rax]     	RAX=0000000000000033                    	
+00005514	.text:check_key+38      	test    al, al                  	PF=1                                    	
+00005514	.text:check_key+3A      	jnz     short loc_7FF72EE414AD  	                                        	
+00005514	.text:check_key:loc_7FF72EE414AD	mov     rax, [rbp+p]            	RAX=00007FF72EE4A007                    	
+00005514	.text:check_key+21      	movzx   eax, byte ptr [rax]     	RAX=0000000000000033                    	
+00005514	.text:check_key+24      	cmp     al, 2Dh ; '-'           	AF=1                                    	
+00005514	.text:check_key+26      	jnz     short loc_7FF72EE414BC  	                                        	
+00005514	.text:check_key:loc_7FF72EE414BC	add     [rbp+p], 1              	PF=0 AF=0                               	
+00005514	.text:check_key:loc_7FF72EE414C1	mov     rax, [rbp+p]            	RAX=00007FF72EE4A008                    	
+00005514	.text:check_key+35      	movzx   eax, byte ptr [rax]     	RAX=0000000000000034                    	
+00005514	.text:check_key+38      	test    al, al                  	                                        	
+00005514	.text:check_key+3A      	jnz     short loc_7FF72EE414AD  	                                        	
+00005514	.text:check_key:loc_7FF72EE414AD	mov     rax, [rbp+p]            	RAX=00007FF72EE4A008                    	
+00005514	.text:check_key+21      	movzx   eax, byte ptr [rax]     	RAX=0000000000000034                    	
+00005514	.text:check_key+24      	cmp     al, 2Dh ; '-'           	AF=1                                    	
+00005514	.text:check_key+26      	jnz     short loc_7FF72EE414BC  	                                        	
+00005514	.text:check_key:loc_7FF72EE414BC	add     [rbp+p], 1              	PF=1 AF=0                               	
+00005514	.text:check_key:loc_7FF72EE414C1	mov     rax, [rbp+p]            	RAX=00007FF72EE4A009                    	
+00005514	.text:check_key+35      	movzx   eax, byte ptr [rax]     	RAX=000000000000002D                    	
+00005514	.text:check_key+38      	test    al, al                  	                                        	
+00005514	.text:check_key+3A      	jnz     short loc_7FF72EE414AD  	                                        	
+00005514	.text:check_key:loc_7FF72EE414AD	mov     rax, [rbp+p]            	RAX=00007FF72EE4A009                    	
+00005514	.text:check_key+21      	movzx   eax, byte ptr [rax]     	RAX=000000000000002D                    	
+00005514	.text:check_key+24      	cmp     al, 2Dh ; '-'           	ZF=1                                    	
+00005514	.text:check_key+26      	jnz     short loc_7FF72EE414BC  	                                        	
+00005514	.text:check_key+28      	add     [rbp+parts], 1          	ZF=0                                    	
+00005514	.text:check_key:loc_7FF72EE414BC	add     [rbp+p], 1              	                                        	
+00005514	.text:check_key:loc_7FF72EE414C1	mov     rax, [rbp+p]            	RAX=00007FF72EE4A00A                    	
+00005514	.text:check_key+35      	movzx   eax, byte ptr [rax]     	RAX=0000000000000045                    	
+00005514	.text:check_key+38      	test    al, al                  	PF=0                                    	
+00005514	.text:check_key+3A      	jnz     short loc_7FF72EE414AD  	                                        	
+00005514	.text:check_key:loc_7FF72EE414AD	mov     rax, [rbp+p]            	RAX=00007FF72EE4A00A                    	
+00005514	.text:check_key+21      	movzx   eax, byte ptr [rax]     	RAX=0000000000000045                    	
+00005514	.text:check_key+24      	cmp     al, 2Dh ; '-'           	PF=1 AF=1                               	
+00005514	.text:check_key+26      	jnz     short loc_7FF72EE414BC  	                                        	
+00005514	.text:check_key:loc_7FF72EE414BC	add     [rbp+p], 1              	PF=0 AF=0                               	
+00005514	.text:check_key:loc_7FF72EE414C1	mov     rax, [rbp+p]            	RAX=00007FF72EE4A00B                    	
+00005514	.text:check_key+35      	movzx   eax, byte ptr [rax]     	RAX=0000000000000046                    	
+00005514	.text:check_key+38      	test    al, al                  	                                        	
+00005514	.text:check_key+3A      	jnz     short loc_7FF72EE414AD  	                                        	
+00005514	.text:check_key:loc_7FF72EE414AD	mov     rax, [rbp+p]            	RAX=00007FF72EE4A00B                    	
+00005514	.text:check_key+21      	movzx   eax, byte ptr [rax]     	RAX=0000000000000046                    	
+00005514	.text:check_key+24      	cmp     al, 2Dh ; '-'           	AF=1                                    	
+00005514	.text:check_key+26      	jnz     short loc_7FF72EE414BC  	                                        	
+00005514	.text:check_key:loc_7FF72EE414BC	add     [rbp+p], 1              	PF=1 AF=0                               	
+00005514	.text:check_key:loc_7FF72EE414C1	mov     rax, [rbp+p]            	RAX=00007FF72EE4A00C                    	
+00005514	.text:check_key+35      	movzx   eax, byte ptr [rax]     	RAX=0000000000000047                    	
+00005514	.text:check_key+38      	test    al, al                  	                                        	
+00005514	.text:check_key+3A      	jnz     short loc_7FF72EE414AD  	                                        	
+00005514	.text:check_key:loc_7FF72EE414AD	mov     rax, [rbp+p]            	RAX=00007FF72EE4A00C                    	
+00005514	.text:check_key+21      	movzx   eax, byte ptr [rax]     	RAX=0000000000000047                    	
+00005514	.text:check_key+24      	cmp     al, 2Dh ; '-'           	PF=0 AF=1                               	
+00005514	.text:check_key+26      	jnz     short loc_7FF72EE414BC  	                                        	
+00005514	.text:check_key:loc_7FF72EE414BC	add     [rbp+p], 1              	AF=0                                    	
+00005514	.text:check_key:loc_7FF72EE414C1	mov     rax, [rbp+p]            	RAX=00007FF72EE4A00D                    	
+00005514	.text:check_key+35      	movzx   eax, byte ptr [rax]     	RAX=0000000000000048                    	
+00005514	.text:check_key+38      	test    al, al                  	PF=1                                    	
+00005514	.text:check_key+3A      	jnz     short loc_7FF72EE414AD  	                                        	
+00005514	.text:check_key:loc_7FF72EE414AD	mov     rax, [rbp+p]            	RAX=00007FF72EE4A00D                    	
+00005514	.text:check_key+21      	movzx   eax, byte ptr [rax]     	RAX=0000000000000048                    	
+00005514	.text:check_key+24      	cmp     al, 2Dh ; '-'           	AF=1                                    	
+00005514	.text:check_key+26      	jnz     short loc_7FF72EE414BC  	                                        	
+00005514	.text:check_key:loc_7FF72EE414BC	add     [rbp+p], 1              	PF=0 AF=0                               	
+00005514	.text:check_key:loc_7FF72EE414C1	mov     rax, [rbp+p]            	RAX=00007FF72EE4A00E                    	
+00005514	.text:check_key+35      	movzx   eax, byte ptr [rax]     	RAX=000000000000002D                    	
+00005514	.text:check_key+38      	test    al, al                  	PF=1                                    	
+00005514	.text:check_key+3A      	jnz     short loc_7FF72EE414AD  	                                        	
+00005514	.text:check_key:loc_7FF72EE414AD	mov     rax, [rbp+p]            	RAX=00007FF72EE4A00E                    	
+00005514	.text:check_key+21      	movzx   eax, byte ptr [rax]     	RAX=000000000000002D                    	
+00005514	.text:check_key+24      	cmp     al, 2Dh ; '-'           	ZF=1                                    	
+00005514	.text:check_key+26      	jnz     short loc_7FF72EE414BC  	                                        	
+00005514	.text:check_key+28      	add     [rbp+parts], 1          	PF=0 ZF=0                               	
+00005514	.text:check_key:loc_7FF72EE414BC	add     [rbp+p], 1              	PF=1                                    	
+00005514	.text:check_key:loc_7FF72EE414C1	mov     rax, [rbp+p]            	RAX=00007FF72EE4A00F                    	
+00005514	.text:check_key+35      	movzx   eax, byte ptr [rax]     	RAX=0000000000000035                    	
+00005514	.text:check_key+38      	test    al, al                  	                                        	
+00005514	.text:check_key+3A      	jnz     short loc_7FF72EE414AD  	                                        	
+00005514	.text:check_key:loc_7FF72EE414AD	mov     rax, [rbp+p]            	RAX=00007FF72EE4A00F                    	
+00005514	.text:check_key+21      	movzx   eax, byte ptr [rax]     	RAX=0000000000000035                    	
+00005514	.text:check_key+24      	cmp     al, 2Dh ; '-'           	PF=0 AF=1                               	
+00005514	.text:check_key+26      	jnz     short loc_7FF72EE414BC  	                                        	
+00005514	.text:check_key:loc_7FF72EE414BC	add     [rbp+p], 1              	                                        	
+00005514	.text:check_key:loc_7FF72EE414C1	mov     rax, [rbp+p]            	RAX=00007FF72EE4A010                    	
+00005514	.text:check_key+35      	movzx   eax, byte ptr [rax]     	RAX=0000000000000036                    	
+00005514	.text:check_key+38      	test    al, al                  	PF=1 AF=0                               	
+00005514	.text:check_key+3A      	jnz     short loc_7FF72EE414AD  	                                        	
+00005514	.text:check_key:loc_7FF72EE414AD	mov     rax, [rbp+p]            	RAX=00007FF72EE4A010                    	
+00005514	.text:check_key+21      	movzx   eax, byte ptr [rax]     	RAX=0000000000000036                    	
+00005514	.text:check_key+24      	cmp     al, 2Dh ; '-'           	AF=1                                    	
+00005514	.text:check_key+26      	jnz     short loc_7FF72EE414BC  	                                        	
+00005514	.text:check_key:loc_7FF72EE414BC	add     [rbp+p], 1              	AF=0                                    	
+00005514	.text:check_key:loc_7FF72EE414C1	mov     rax, [rbp+p]            	RAX=00007FF72EE4A011                    	
+00005514	.text:check_key+35      	movzx   eax, byte ptr [rax]     	RAX=0000000000000037                    	
+00005514	.text:check_key+38      	test    al, al                  	PF=0                                    	
+00005514	.text:check_key+3A      	jnz     short loc_7FF72EE414AD  	                                        	
+00005514	.text:check_key:loc_7FF72EE414AD	mov     rax, [rbp+p]            	RAX=00007FF72EE4A011                    	
+00005514	.text:check_key+21      	movzx   eax, byte ptr [rax]     	RAX=0000000000000037                    	
+00005514	.text:check_key+24      	cmp     al, 2Dh ; '-'           	PF=1 AF=1                               	
+00005514	.text:check_key+26      	jnz     short loc_7FF72EE414BC  	                                        	
+00005514	.text:check_key:loc_7FF72EE414BC	add     [rbp+p], 1              	AF=0                                    	
+00005514	.text:check_key:loc_7FF72EE414C1	mov     rax, [rbp+p]            	RAX=00007FF72EE4A012                    	
+00005514	.text:check_key+35      	movzx   eax, byte ptr [rax]     	RAX=0000000000000038                    	
+00005514	.text:check_key+38      	test    al, al                  	PF=0                                    	
+00005514	.text:check_key+3A      	jnz     short loc_7FF72EE414AD  	                                        	
+00005514	.text:check_key:loc_7FF72EE414AD	mov     rax, [rbp+p]            	RAX=00007FF72EE4A012                    	
+00005514	.text:check_key+21      	movzx   eax, byte ptr [rax]     	RAX=0000000000000038                    	
+00005514	.text:check_key+24      	cmp     al, 2Dh ; '-'           	AF=1                                    	
+00005514	.text:check_key+26      	jnz     short loc_7FF72EE414BC  	                                        	
+00005514	.text:check_key:loc_7FF72EE414BC	add     [rbp+p], 1              	AF=0                                    	
+00005514	.text:check_key:loc_7FF72EE414C1	mov     rax, [rbp+p]            	RAX=00007FF72EE4A013                    	
+00005514	.text:check_key+35      	movzx   eax, byte ptr [rax]     	RAX=0000000000000000                    	
+00005514	.text:check_key+38      	test    al, al                  	PF=1 ZF=1                               	
+00005514	.text:check_key+3A      	jnz     short loc_7FF72EE414AD  	                                        	
+00005514	.text:check_key+3C      	cmp     [rbp+parts], 4          	                                        	
+00005514	.text:check_key+40      	jz      short loc_7FF72EE414DC  	                                        	
+00005514	.text:check_key:loc_7FF72EE414DC	mov     [rbp+total], 0          	                                        	
+00005514	.text:check_key+53      	mov     rax, [rbp+key]          	RAX=00007FF72EE4A000                    	
+00005514	.text:check_key+57      	mov     [rbp+p_0], rax          	                                        	
+00005514	.text:check_key+5B      	jmp     short loc_7FF72EE41539  	                                        	
+00005514	.text:check_key:loc_7FF72EE41539	mov     rax, [rbp+p_0]          	                                        	
+00005514	.text:check_key+AD      	movzx   eax, byte ptr [rax]     	RAX=0000000000000041                    	
+00005514	.text:check_key+B0      	test    al, al                  	ZF=0                                    	
+00005514	.text:check_key+B2      	jnz     short loc_7FF72EE414ED  	                                        	
+00005514	.text:check_key:loc_7FF72EE414ED	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A000                    	
+00005514	.text:check_key+61      	movzx   eax, byte ptr [rax]     	RAX=0000000000000041                    	
+00005514	.text:check_key+64      	cmp     al, 2Dh ; '-'           	AF=1                                    	
+00005514	.text:check_key+66      	jz      short loc_7FF72EE41534  	                                        	
+00005514	.text:check_key+68      	mov     edx, [rbp+total]        	RDX=0000000000000000                    	
+00005514	.text:check_key+6B      	mov     eax, edx                	RAX=0000000000000000                    	
+00005514	.text:check_key+6D      	shl     eax, 5                  	AF=0 ZF=1                               	
+00005514	.text:check_key+70      	sub     eax, edx                	                                        	
+00005514	.text:check_key+72      	mov     ecx, eax                	RCX=0000000000000000                    	
+00005514	.text:check_key+74      	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A000                    	
+00005514	.text:check_key+78      	movzx   eax, byte ptr [rax]     	RAX=0000000000000041                    	
+00005514	.text:check_key+7B      	movzx   eax, al                 	                                        	
+00005514	.text:check_key+7E      	lea     edx, [rcx+rax]          	RDX=0000000000000041                    	
+00005514	.text:check_key+81      	mov     ecx, edx                	RCX=0000000000000041                    	
+00005514	.text:check_key+83      	mov     eax, 80078071h          	RAX=0000000080078071                    	
+00005514	.text:check_key+88      	imul    rax, rcx                	RAX=0000002081E79CB1 ZF=0               	
+00005514	.text:check_key+8C      	shr     rax, 20h                	RAX=0000000000000020 CF=1 PF=0          	
+00005514	.text:check_key+90      	shr     eax, 0Fh                	RAX=0000000000000000 CF=0 PF=1 ZF=1     	
+00005514	.text:check_key+93      	mov     [rbp+total], eax        	                                        	
+00005514	.text:check_key+96      	mov     eax, [rbp+total]        	                                        	
+00005514	.text:check_key+99      	imul    eax, 0FFF1h             	                                        	
+00005514	.text:check_key+9F      	sub     edx, eax                	ZF=0                                    	
+00005514	.text:check_key+A1      	mov     [rbp+total], edx        	                                        	
+00005514	.text:check_key:loc_7FF72EE41534	add     [rbp+p_0], 1            	PF=0                                    	
+00005514	.text:check_key:loc_7FF72EE41539	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A001                    	
+00005514	.text:check_key+AD      	movzx   eax, byte ptr [rax]     	RAX=0000000000000042                    	
+00005514	.text:check_key+B0      	test    al, al                  	PF=1                                    	
+00005514	.text:check_key+B2      	jnz     short loc_7FF72EE414ED  	                                        	
+00005514	.text:check_key:loc_7FF72EE414ED	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A001                    	
+00005514	.text:check_key+61      	movzx   eax, byte ptr [rax]     	RAX=0000000000000042                    	
+00005514	.text:check_key+64      	cmp     al, 2Dh ; '-'           	PF=0 AF=1                               	
+00005514	.text:check_key+66      	jz      short loc_7FF72EE41534  	                                        	
+00005514	.text:check_key+68      	mov     edx, [rbp+total]        	                                        	
+00005514	.text:check_key+6B      	mov     eax, edx                	RAX=0000000000000041                    	
+00005514	.text:check_key+6D      	shl     eax, 5                  	RAX=0000000000000820 AF=0               	
+00005514	.text:check_key+70      	sub     eax, edx                	RAX=00000000000007DF AF=1               	
+00005514	.text:check_key+72      	mov     ecx, eax                	RCX=00000000000007DF                    	
+00005514	.text:check_key+74      	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A001                    	
+00005514	.text:check_key+78      	movzx   eax, byte ptr [rax]     	RAX=0000000000000042                    	
+00005514	.text:check_key+7B      	movzx   eax, al                 	                                        	
+00005514	.text:check_key+7E      	lea     edx, [rcx+rax]          	RDX=0000000000000821                    	
+00005514	.text:check_key+81      	mov     ecx, edx                	RCX=0000000000000821                    	
+00005514	.text:check_key+83      	mov     eax, 80078071h          	RAX=0000000080078071                    	
+00005514	.text:check_key+88      	imul    rax, rcx                	RAX=00000410BCFB1691 AF=0               	
+00005514	.text:check_key+8C      	shr     rax, 20h                	RAX=0000000000000410 CF=1               	
+00005514	.text:check_key+90      	shr     eax, 0Fh                	RAX=0000000000000000 CF=0 PF=1 ZF=1     	
+00005514	.text:check_key+93      	mov     [rbp+total], eax        	                                        	
+00005514	.text:check_key+96      	mov     eax, [rbp+total]        	                                        	
+00005514	.text:check_key+99      	imul    eax, 0FFF1h             	                                        	
+00005514	.text:check_key+9F      	sub     edx, eax                	ZF=0                                    	
+00005514	.text:check_key+A1      	mov     [rbp+total], edx        	                                        	
+00005514	.text:check_key:loc_7FF72EE41534	add     [rbp+p_0], 1            	PF=0                                    	
+00005514	.text:check_key:loc_7FF72EE41539	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A002                    	
+00005514	.text:check_key+AD      	movzx   eax, byte ptr [rax]     	RAX=0000000000000043                    	
+00005514	.text:check_key+B0      	test    al, al                  	                                        	
+00005514	.text:check_key+B2      	jnz     short loc_7FF72EE414ED  	                                        	
+00005514	.text:check_key:loc_7FF72EE414ED	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A002                    	
+00005514	.text:check_key+61      	movzx   eax, byte ptr [rax]     	RAX=0000000000000043                    	
+00005514	.text:check_key+64      	cmp     al, 2Dh ; '-'           	AF=1                                    	
+00005514	.text:check_key+66      	jz      short loc_7FF72EE41534  	                                        	
+00005514	.text:check_key+68      	mov     edx, [rbp+total]        	                                        	
+00005514	.text:check_key+6B      	mov     eax, edx                	RAX=0000000000000821                    	
+00005514	.text:check_key+6D      	shl     eax, 5                  	RAX=0000000000010420 AF=0               	
+00005514	.text:check_key+70      	sub     eax, edx                	RAX=000000000000FBFF PF=1 AF=1          	
+00005514	.text:check_key+72      	mov     ecx, eax                	RCX=000000000000FBFF                    	
+00005514	.text:check_key+74      	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A002                    	
+00005514	.text:check_key+78      	movzx   eax, byte ptr [rax]     	RAX=0000000000000043                    	
+00005514	.text:check_key+7B      	movzx   eax, al                 	                                        	
+00005514	.text:check_key+7E      	lea     edx, [rcx+rax]          	RDX=000000000000FC42                    	
+00005514	.text:check_key+81      	mov     ecx, edx                	RCX=000000000000FC42                    	
+00005514	.text:check_key+83      	mov     eax, 80078071h          	RAX=0000000080078071                    	
+00005514	.text:check_key+88      	imul    rax, rcx                	RAX=00007E28645E5922 AF=0               	
+00005514	.text:check_key+8C      	shr     rax, 20h                	RAX=0000000000007E28                    	
+00005514	.text:check_key+90      	shr     eax, 0Fh                	RAX=0000000000000000 CF=1 ZF=1          	
+00005514	.text:check_key+93      	mov     [rbp+total], eax        	                                        	
+00005514	.text:check_key+96      	mov     eax, [rbp+total]        	                                        	
+00005514	.text:check_key+99      	imul    eax, 0FFF1h             	CF=0                                    	
+00005514	.text:check_key+9F      	sub     edx, eax                	ZF=0                                    	
+00005514	.text:check_key+A1      	mov     [rbp+total], edx        	                                        	
+00005514	.text:check_key:loc_7FF72EE41534	add     [rbp+p_0], 1            	                                        	
+00005514	.text:check_key:loc_7FF72EE41539	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A003                    	
+00005514	.text:check_key+AD      	movzx   eax, byte ptr [rax]     	RAX=0000000000000044                    	
+00005514	.text:check_key+B0      	test    al, al                  	                                        	
+00005514	.text:check_key+B2      	jnz     short loc_7FF72EE414ED  	                                        	
+00005514	.text:check_key:loc_7FF72EE414ED	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A003                    	
+00005514	.text:check_key+61      	movzx   eax, byte ptr [rax]     	RAX=0000000000000044                    	
+00005514	.text:check_key+64      	cmp     al, 2Dh ; '-'           	AF=1                                    	
+00005514	.text:check_key+66      	jz      short loc_7FF72EE41534  	                                        	
+00005514	.text:check_key+68      	mov     edx, [rbp+total]        	                                        	
+00005514	.text:check_key+6B      	mov     eax, edx                	RAX=000000000000FC42                    	
+00005514	.text:check_key+6D      	shl     eax, 5                  	RAX=00000000001F8840 PF=0 AF=0          	
+00005514	.text:check_key+70      	sub     eax, edx                	RAX=00000000001E8BFE AF=1               	
+00005514	.text:check_key+72      	mov     ecx, eax                	RCX=00000000001E8BFE                    	
+00005514	.text:check_key+74      	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A003                    	
+00005514	.text:check_key+78      	movzx   eax, byte ptr [rax]     	RAX=0000000000000044                    	
+00005514	.text:check_key+7B      	movzx   eax, al                 	                                        	
+00005514	.text:check_key+7E      	lea     edx, [rcx+rax]          	RDX=00000000001E8C42                    	
+00005514	.text:check_key+81      	mov     ecx, edx                	RCX=00000000001E8C42                    	
+00005514	.text:check_key+83      	mov     eax, 80078071h          	RAX=0000000080078071                    	
+00005514	.text:check_key+88      	imul    rax, rcx                	RAX=000F4706296AE922 PF=1 AF=0          	
+00005514	.text:check_key+8C      	shr     rax, 20h                	RAX=00000000000F4706                    	
+00005514	.text:check_key+90      	shr     eax, 0Fh                	RAX=000000000000001E CF=1               	
+00005514	.text:check_key+93      	mov     [rbp+total], eax        	                                        	
+00005514	.text:check_key+96      	mov     eax, [rbp+total]        	                                        	
+00005514	.text:check_key+99      	imul    eax, 0FFF1h             	RAX=00000000001DFE3E CF=0 PF=0          	
+00005514	.text:check_key+9F      	sub     edx, eax                	RDX=0000000000008E04 AF=1               	
+00005514	.text:check_key+A1      	mov     [rbp+total], edx        	                                        	
+00005514	.text:check_key:loc_7FF72EE41534	add     [rbp+p_0], 1            	AF=0                                    	
+00005514	.text:check_key:loc_7FF72EE41539	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A004                    	
+00005514	.text:check_key+AD      	movzx   eax, byte ptr [rax]     	RAX=000000000000002D                    	
+00005514	.text:check_key+B0      	test    al, al                  	PF=1                                    	
+00005514	.text:check_key+B2      	jnz     short loc_7FF72EE414ED  	                                        	
+00005514	.text:check_key:loc_7FF72EE414ED	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A004                    	
+00005514	.text:check_key+61      	movzx   eax, byte ptr [rax]     	RAX=000000000000002D                    	
+00005514	.text:check_key+64      	cmp     al, 2Dh ; '-'           	ZF=1                                    	
+00005514	.text:check_key+66      	jz      short loc_7FF72EE41534  	                                        	
+00005514	.text:check_key:loc_7FF72EE41534	add     [rbp+p_0], 1            	ZF=0                                    	
+00005514	.text:check_key:loc_7FF72EE41539	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A005                    	
+00005514	.text:check_key+AD      	movzx   eax, byte ptr [rax]     	RAX=0000000000000031                    	
+00005514	.text:check_key+B0      	test    al, al                  	PF=0                                    	
+00005514	.text:check_key+B2      	jnz     short loc_7FF72EE414ED  	                                        	
+00005514	.text:check_key:loc_7FF72EE414ED	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A005                    	
+00005514	.text:check_key+61      	movzx   eax, byte ptr [rax]     	RAX=0000000000000031                    	
+00005514	.text:check_key+64      	cmp     al, 2Dh ; '-'           	AF=1                                    	
+00005514	.text:check_key+66      	jz      short loc_7FF72EE41534  	                                        	
+00005514	.text:check_key+68      	mov     edx, [rbp+total]        	                                        	
+00005514	.text:check_key+6B      	mov     eax, edx                	RAX=0000000000008E04                    	
+00005514	.text:check_key+6D      	shl     eax, 5                  	RAX=000000000011C080 AF=0               	
+00005514	.text:check_key+70      	sub     eax, edx                	RAX=000000000011327C AF=1               	
+00005514	.text:check_key+72      	mov     ecx, eax                	RCX=000000000011327C                    	
+00005514	.text:check_key+74      	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A005                    	
+00005514	.text:check_key+78      	movzx   eax, byte ptr [rax]     	RAX=0000000000000031                    	
+00005514	.text:check_key+7B      	movzx   eax, al                 	                                        	
+00005514	.text:check_key+7E      	lea     edx, [rcx+rax]          	RDX=00000000001132AD                    	
+00005514	.text:check_key+81      	mov     ecx, edx                	RCX=00000000001132AD                    	
+00005514	.text:check_key+83      	mov     eax, 80078071h          	RAX=0000000080078071                    	
+00005514	.text:check_key+88      	imul    rax, rcx                	RAX=000899D783A8DE5D AF=0               	
+00005514	.text:check_key+8C      	shr     rax, 20h                	RAX=00000000000899D7 CF=1 PF=1          	
+00005514	.text:check_key+90      	shr     eax, 0Fh                	RAX=0000000000000011 CF=0               	
+00005514	.text:check_key+93      	mov     [rbp+total], eax        	                                        	
+00005514	.text:check_key+96      	mov     eax, [rbp+total]        	                                        	
+00005514	.text:check_key+99      	imul    eax, 0FFF1h             	RAX=000000000010FF01 PF=0               	
+00005514	.text:check_key+9F      	sub     edx, eax                	RDX=00000000000033AC PF=1               	
+00005514	.text:check_key+A1      	mov     [rbp+total], edx        	                                        	
+00005514	.text:check_key:loc_7FF72EE41534	add     [rbp+p_0], 1            	                                        	
+00005514	.text:check_key:loc_7FF72EE41539	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A006                    	
+00005514	.text:check_key+AD      	movzx   eax, byte ptr [rax]     	RAX=0000000000000032                    	
+00005514	.text:check_key+B0      	test    al, al                  	PF=0                                    	
+00005514	.text:check_key+B2      	jnz     short loc_7FF72EE414ED  	                                        	
+00005514	.text:check_key:loc_7FF72EE414ED	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A006                    	
+00005514	.text:check_key+61      	movzx   eax, byte ptr [rax]     	RAX=0000000000000032                    	
+00005514	.text:check_key+64      	cmp     al, 2Dh ; '-'           	PF=1 AF=1                               	
+00005514	.text:check_key+66      	jz      short loc_7FF72EE41534  	                                        	
+00005514	.text:check_key+68      	mov     edx, [rbp+total]        	                                        	
+00005514	.text:check_key+6B      	mov     eax, edx                	RAX=00000000000033AC                    	
+00005514	.text:check_key+6D      	shl     eax, 5                  	RAX=0000000000067580 PF=0 AF=0          	
+00005514	.text:check_key+70      	sub     eax, edx                	RAX=00000000000641D4 PF=1 AF=1          	
+00005514	.text:check_key+72      	mov     ecx, eax                	RCX=00000000000641D4                    	
+00005514	.text:check_key+74      	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A006                    	
+00005514	.text:check_key+78      	movzx   eax, byte ptr [rax]     	RAX=0000000000000032                    	
+00005514	.text:check_key+7B      	movzx   eax, al                 	                                        	
+00005514	.text:check_key+7E      	lea     edx, [rcx+rax]          	RDX=0000000000064206                    	
+00005514	.text:check_key+81      	mov     ecx, edx                	RCX=0000000000064206                    	
+00005514	.text:check_key+83      	mov     eax, 80078071h          	RAX=0000000080078071                    	
+00005514	.text:check_key+88      	imul    rax, rcx                	RAX=00032131F1F024A6 AF=0               	
+00005514	.text:check_key+8C      	shr     rax, 20h                	RAX=0000000000032131 CF=1 PF=0          	
+00005514	.text:check_key+90      	shr     eax, 0Fh                	RAX=0000000000000006 CF=0 PF=1          	
+00005514	.text:check_key+93      	mov     [rbp+total], eax        	                                        	
+00005514	.text:check_key+96      	mov     eax, [rbp+total]        	                                        	
+00005514	.text:check_key+99      	imul    eax, 0FFF1h             	RAX=000000000005FFA6                    	
+00005514	.text:check_key+9F      	sub     edx, eax                	RDX=0000000000004260                    	
+00005514	.text:check_key+A1      	mov     [rbp+total], edx        	                                        	
+00005514	.text:check_key:loc_7FF72EE41534	add     [rbp+p_0], 1            	PF=0                                    	
+00005514	.text:check_key:loc_7FF72EE41539	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A007                    	
+00005514	.text:check_key+AD      	movzx   eax, byte ptr [rax]     	RAX=0000000000000033                    	
+00005514	.text:check_key+B0      	test    al, al                  	PF=1                                    	
+00005514	.text:check_key+B2      	jnz     short loc_7FF72EE414ED  	                                        	
+00005514	.text:check_key:loc_7FF72EE414ED	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A007                    	
+00005514	.text:check_key+61      	movzx   eax, byte ptr [rax]     	RAX=0000000000000033                    	
+00005514	.text:check_key+64      	cmp     al, 2Dh ; '-'           	AF=1                                    	
+00005514	.text:check_key+66      	jz      short loc_7FF72EE41534  	                                        	
+00005514	.text:check_key+68      	mov     edx, [rbp+total]        	                                        	
+00005514	.text:check_key+6B      	mov     eax, edx                	RAX=0000000000004260                    	
+00005514	.text:check_key+6D      	shl     eax, 5                  	RAX=0000000000084C00 AF=0               	
+00005514	.text:check_key+70      	sub     eax, edx                	RAX=00000000000809A0                    	
+00005514	.text:check_key+72      	mov     ecx, eax                	RCX=00000000000809A0                    	
+00005514	.text:check_key+74      	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A007                    	
+00005514	.text:check_key+78      	movzx   eax, byte ptr [rax]     	RAX=0000000000000033                    	
+00005514	.text:check_key+7B      	movzx   eax, al                 	                                        	
+00005514	.text:check_key+7E      	lea     edx, [rcx+rax]          	RDX=00000000000809D3                    	
+00005514	.text:check_key+81      	mov     ecx, edx                	RCX=00000000000809D3                    	
+00005514	.text:check_key+83      	mov     eax, 80078071h          	RAX=0000000080078071                    	
+00005514	.text:check_key+88      	imul    rax, rcx                	RAX=00040525CD3AD623 PF=0               	
+00005514	.text:check_key+8C      	shr     rax, 20h                	RAX=0000000000040525 CF=1               	
+00005514	.text:check_key+90      	shr     eax, 0Fh                	RAX=0000000000000008 CF=0               	
+00005514	.text:check_key+93      	mov     [rbp+total], eax        	                                        	
+00005514	.text:check_key+96      	mov     eax, [rbp+total]        	                                        	
+00005514	.text:check_key+99      	imul    eax, 0FFF1h             	RAX=000000000007FF88 PF=1               	
+00005514	.text:check_key+9F      	sub     edx, eax                	RDX=0000000000000A4B AF=1               	
+00005514	.text:check_key+A1      	mov     [rbp+total], edx        	                                        	
+00005514	.text:check_key:loc_7FF72EE41534	add     [rbp+p_0], 1            	PF=0 AF=0                               	
+00005514	.text:check_key:loc_7FF72EE41539	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A008                    	
+00005514	.text:check_key+AD      	movzx   eax, byte ptr [rax]     	RAX=0000000000000034                    	
+00005514	.text:check_key+B0      	test    al, al                  	                                        	
+00005514	.text:check_key+B2      	jnz     short loc_7FF72EE414ED  	                                        	
+00005514	.text:check_key:loc_7FF72EE414ED	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A008                    	
+00005514	.text:check_key+61      	movzx   eax, byte ptr [rax]     	RAX=0000000000000034                    	
+00005514	.text:check_key+64      	cmp     al, 2Dh ; '-'           	AF=1                                    	
+00005514	.text:check_key+66      	jz      short loc_7FF72EE41534  	                                        	
+00005514	.text:check_key+68      	mov     edx, [rbp+total]        	                                        	
+00005514	.text:check_key+6B      	mov     eax, edx                	RAX=0000000000000A4B                    	
+00005514	.text:check_key+6D      	shl     eax, 5                  	RAX=0000000000014960 PF=1 AF=0          	
+00005514	.text:check_key+70      	sub     eax, edx                	RAX=0000000000013F15 PF=0 AF=1          	
+00005514	.text:check_key+72      	mov     ecx, eax                	RCX=0000000000013F15                    	
+00005514	.text:check_key+74      	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A008                    	
+00005514	.text:check_key+78      	movzx   eax, byte ptr [rax]     	RAX=0000000000000034                    	
+00005514	.text:check_key+7B      	movzx   eax, al                 	                                        	
+00005514	.text:check_key+7E      	lea     edx, [rcx+rax]          	RDX=0000000000013F49                    	
+00005514	.text:check_key+81      	mov     ecx, edx                	RCX=0000000000013F49                    	
+00005514	.text:check_key+83      	mov     eax, 80078071h          	RAX=0000000080078071                    	
+00005514	.text:check_key+88      	imul    rax, rcx                	RAX=00009FADDB306F39 PF=1 AF=0          	
+00005514	.text:check_key+8C      	shr     rax, 20h                	RAX=0000000000009FAD CF=1 PF=0          	
+00005514	.text:check_key+90      	shr     eax, 0Fh                	RAX=0000000000000001 CF=0               	
+00005514	.text:check_key+93      	mov     [rbp+total], eax        	                                        	
+00005514	.text:check_key+96      	mov     eax, [rbp+total]        	                                        	
+00005514	.text:check_key+99      	imul    eax, 0FFF1h             	RAX=000000000000FFF1                    	
+00005514	.text:check_key+9F      	sub     edx, eax                	RDX=0000000000003F58                    	
+00005514	.text:check_key+A1      	mov     [rbp+total], edx        	                                        	
+00005514	.text:check_key:loc_7FF72EE41534	add     [rbp+p_0], 1            	PF=1                                    	
+00005514	.text:check_key:loc_7FF72EE41539	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A009                    	
+00005514	.text:check_key+AD      	movzx   eax, byte ptr [rax]     	RAX=000000000000002D                    	
+00005514	.text:check_key+B0      	test    al, al                  	                                        	
+00005514	.text:check_key+B2      	jnz     short loc_7FF72EE414ED  	                                        	
+00005514	.text:check_key:loc_7FF72EE414ED	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A009                    	
+00005514	.text:check_key+61      	movzx   eax, byte ptr [rax]     	RAX=000000000000002D                    	
+00005514	.text:check_key+64      	cmp     al, 2Dh ; '-'           	ZF=1                                    	
+00005514	.text:check_key+66      	jz      short loc_7FF72EE41534  	                                        	
+00005514	.text:check_key:loc_7FF72EE41534	add     [rbp+p_0], 1            	ZF=0                                    	
+00005514	.text:check_key:loc_7FF72EE41539	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A00A                    	
+00005514	.text:check_key+AD      	movzx   eax, byte ptr [rax]     	RAX=0000000000000045                    	
+00005514	.text:check_key+B0      	test    al, al                  	PF=0                                    	
+00005514	.text:check_key+B2      	jnz     short loc_7FF72EE414ED  	                                        	
+00005514	.text:check_key:loc_7FF72EE414ED	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A00A                    	
+00005514	.text:check_key+61      	movzx   eax, byte ptr [rax]     	RAX=0000000000000045                    	
+00005514	.text:check_key+64      	cmp     al, 2Dh ; '-'           	PF=1 AF=1                               	
+00005514	.text:check_key+66      	jz      short loc_7FF72EE41534  	                                        	
+00005514	.text:check_key+68      	mov     edx, [rbp+total]        	                                        	
+00005514	.text:check_key+6B      	mov     eax, edx                	RAX=0000000000003F58                    	
+00005514	.text:check_key+6D      	shl     eax, 5                  	RAX=000000000007EB00 AF=0               	
+00005514	.text:check_key+70      	sub     eax, edx                	RAX=000000000007ABA8 PF=0 AF=1          	
+00005514	.text:check_key+72      	mov     ecx, eax                	RCX=000000000007ABA8                    	
+00005514	.text:check_key+74      	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A00A                    	
+00005514	.text:check_key+78      	movzx   eax, byte ptr [rax]     	RAX=0000000000000045                    	
+00005514	.text:check_key+7B      	movzx   eax, al                 	                                        	
+00005514	.text:check_key+7E      	lea     edx, [rcx+rax]          	RDX=000000000007ABED                    	
+00005514	.text:check_key+81      	mov     ecx, edx                	RCX=000000000007ABED                    	
+00005514	.text:check_key+83      	mov     eax, 80078071h          	RAX=0000000080078071                    	
+00005514	.text:check_key+88      	imul    rax, rcx                	RAX=0003D6300CD4639D AF=0               	
+00005514	.text:check_key+8C      	shr     rax, 20h                	RAX=000000000003D630 PF=1               	
+00005514	.text:check_key+90      	shr     eax, 0Fh                	RAX=0000000000000007 CF=1 PF=0          	
+00005514	.text:check_key+93      	mov     [rbp+total], eax        	                                        	
+00005514	.text:check_key+96      	mov     eax, [rbp+total]        	                                        	
+00005514	.text:check_key+99      	imul    eax, 0FFF1h             	RAX=000000000006FF97 CF=0               	
+00005514	.text:check_key+9F      	sub     edx, eax                	RDX=000000000000AC56 PF=1               	
+00005514	.text:check_key+A1      	mov     [rbp+total], edx        	                                        	
+00005514	.text:check_key:loc_7FF72EE41534	add     [rbp+p_0], 1            	PF=0                                    	
+00005514	.text:check_key:loc_7FF72EE41539	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A00B                    	
+00005514	.text:check_key+AD      	movzx   eax, byte ptr [rax]     	RAX=0000000000000046                    	
+00005514	.text:check_key+B0      	test    al, al                  	                                        	
+00005514	.text:check_key+B2      	jnz     short loc_7FF72EE414ED  	                                        	
+00005514	.text:check_key:loc_7FF72EE414ED	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A00B                    	
+00005514	.text:check_key+61      	movzx   eax, byte ptr [rax]     	RAX=0000000000000046                    	
+00005514	.text:check_key+64      	cmp     al, 2Dh ; '-'           	AF=1                                    	
+00005514	.text:check_key+66      	jz      short loc_7FF72EE41534  	                                        	
+00005514	.text:check_key+68      	mov     edx, [rbp+total]        	                                        	
+00005514	.text:check_key+6B      	mov     eax, edx                	RAX=000000000000AC56                    	
+00005514	.text:check_key+6D      	shl     eax, 5                  	RAX=0000000000158AC0 PF=1 AF=0          	
+00005514	.text:check_key+70      	sub     eax, edx                	RAX=000000000014DE6A AF=1               	
+00005514	.text:check_key+72      	mov     ecx, eax                	RCX=000000000014DE6A                    	
+00005514	.text:check_key+74      	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A00B                    	
+00005514	.text:check_key+78      	movzx   eax, byte ptr [rax]     	RAX=0000000000000046                    	
+00005514	.text:check_key+7B      	movzx   eax, al                 	                                        	
+00005514	.text:check_key+7E      	lea     edx, [rcx+rax]          	RDX=000000000014DEB0                    	
+00005514	.text:check_key+81      	mov     ecx, edx                	RCX=000000000014DEB0                    	
+00005514	.text:check_key+83      	mov     eax, 80078071h          	RAX=0000000080078071                    	
+00005514	.text:check_key+88      	imul    rax, rcx                	RAX=000A6FF48F5E4BB0 PF=0 AF=0          	
+00005514	.text:check_key+8C      	shr     rax, 20h                	RAX=00000000000A6FF4 CF=1               	
+00005514	.text:check_key+90      	shr     eax, 0Fh                	RAX=0000000000000014 PF=1               	
+00005514	.text:check_key+93      	mov     [rbp+total], eax        	                                        	
+00005514	.text:check_key+96      	mov     eax, [rbp+total]        	                                        	
+00005514	.text:check_key+99      	imul    eax, 0FFF1h             	RAX=000000000013FED4 CF=0               	
+00005514	.text:check_key+9F      	sub     edx, eax                	RDX=000000000000DFDC PF=0 AF=1          	
+00005514	.text:check_key+A1      	mov     [rbp+total], edx        	                                        	
+00005514	.text:check_key:loc_7FF72EE41534	add     [rbp+p_0], 1            	PF=1 AF=0                               	
+00005514	.text:check_key:loc_7FF72EE41539	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A00C                    	
+00005514	.text:check_key+AD      	movzx   eax, byte ptr [rax]     	RAX=0000000000000047                    	
+00005514	.text:check_key+B0      	test    al, al                  	                                        	
+00005514	.text:check_key+B2      	jnz     short loc_7FF72EE414ED  	                                        	
+00005514	.text:check_key:loc_7FF72EE414ED	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A00C                    	
+00005514	.text:check_key+61      	movzx   eax, byte ptr [rax]     	RAX=0000000000000047                    	
+00005514	.text:check_key+64      	cmp     al, 2Dh ; '-'           	PF=0 AF=1                               	
+00005514	.text:check_key+66      	jz      short loc_7FF72EE41534  	                                        	
+00005514	.text:check_key+68      	mov     edx, [rbp+total]        	                                        	
+00005514	.text:check_key+6B      	mov     eax, edx                	RAX=000000000000DFDC                    	
+00005514	.text:check_key+6D      	shl     eax, 5                  	RAX=00000000001BFB80 AF=0               	
+00005514	.text:check_key+70      	sub     eax, edx                	RAX=00000000001B1BA4 AF=1               	
+00005514	.text:check_key+72      	mov     ecx, eax                	RCX=00000000001B1BA4                    	
+00005514	.text:check_key+74      	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A00C                    	
+00005514	.text:check_key+78      	movzx   eax, byte ptr [rax]     	RAX=0000000000000047                    	
+00005514	.text:check_key+7B      	movzx   eax, al                 	                                        	
+00005514	.text:check_key+7E      	lea     edx, [rcx+rax]          	RDX=00000000001B1BEB                    	
+00005514	.text:check_key+81      	mov     ecx, edx                	RCX=00000000001B1BEB                    	
+00005514	.text:check_key+83      	mov     eax, 80078071h          	RAX=0000000080078071                    	
+00005514	.text:check_key+88      	imul    rax, rcx                	RAX=000D8EC0DD59D2BB PF=1 AF=0          	
+00005514	.text:check_key+8C      	shr     rax, 20h                	RAX=00000000000D8EC0 CF=1               	
+00005514	.text:check_key+90      	shr     eax, 0Fh                	RAX=000000000000001B CF=0               	
+00005514	.text:check_key+93      	mov     [rbp+total], eax        	                                        	
+00005514	.text:check_key+96      	mov     eax, [rbp+total]        	                                        	
+00005514	.text:check_key+99      	imul    eax, 0FFF1h             	RAX=00000000001AFE6B PF=0               	
+00005514	.text:check_key+9F      	sub     edx, eax                	RDX=0000000000001D80                    	
+00005514	.text:check_key+A1      	mov     [rbp+total], edx        	                                        	
+00005514	.text:check_key:loc_7FF72EE41534	add     [rbp+p_0], 1            	                                        	
+00005514	.text:check_key:loc_7FF72EE41539	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A00D                    	
+00005514	.text:check_key+AD      	movzx   eax, byte ptr [rax]     	RAX=0000000000000048                    	
+00005514	.text:check_key+B0      	test    al, al                  	PF=1                                    	
+00005514	.text:check_key+B2      	jnz     short loc_7FF72EE414ED  	                                        	
+00005514	.text:check_key:loc_7FF72EE414ED	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A00D                    	
+00005514	.text:check_key+61      	movzx   eax, byte ptr [rax]     	RAX=0000000000000048                    	
+00005514	.text:check_key+64      	cmp     al, 2Dh ; '-'           	AF=1                                    	
+00005514	.text:check_key+66      	jz      short loc_7FF72EE41534  	                                        	
+00005514	.text:check_key+68      	mov     edx, [rbp+total]        	                                        	
+00005514	.text:check_key+6B      	mov     eax, edx                	RAX=0000000000001D80                    	
+00005514	.text:check_key+6D      	shl     eax, 5                  	RAX=000000000003B000 AF=0               	
+00005514	.text:check_key+70      	sub     eax, edx                	RAX=0000000000039280 PF=0               	
+00005514	.text:check_key+72      	mov     ecx, eax                	RCX=0000000000039280                    	
+00005514	.text:check_key+74      	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A00D                    	
+00005514	.text:check_key+78      	movzx   eax, byte ptr [rax]     	RAX=0000000000000048                    	
+00005514	.text:check_key+7B      	movzx   eax, al                 	                                        	
+00005514	.text:check_key+7E      	lea     edx, [rcx+rax]          	RDX=00000000000392C8                    	
+00005514	.text:check_key+81      	mov     ecx, edx                	RCX=00000000000392C8                    	
+00005514	.text:check_key+83      	mov     eax, 80078071h          	RAX=0000000080078071                    	
+00005514	.text:check_key+88      	imul    rax, rcx                	RAX=0001C97ECE6FCA48 PF=1               	
+00005514	.text:check_key+8C      	shr     rax, 20h                	RAX=000000000001C97E CF=1               	
+00005514	.text:check_key+90      	shr     eax, 0Fh                	RAX=0000000000000003                    	
+00005514	.text:check_key+93      	mov     [rbp+total], eax        	                                        	
+00005514	.text:check_key+96      	mov     eax, [rbp+total]        	                                        	
+00005514	.text:check_key+99      	imul    eax, 0FFF1h             	RAX=000000000002FFD3 CF=0 PF=0          	
+00005514	.text:check_key+9F      	sub     edx, eax                	RDX=00000000000092F5 PF=1               	
+00005514	.text:check_key+A1      	mov     [rbp+total], edx        	                                        	
+00005514	.text:check_key:loc_7FF72EE41534	add     [rbp+p_0], 1            	PF=0                                    	
+00005514	.text:check_key:loc_7FF72EE41539	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A00E                    	
+00005514	.text:check_key+AD      	movzx   eax, byte ptr [rax]     	RAX=000000000000002D                    	
+00005514	.text:check_key+B0      	test    al, al                  	PF=1                                    	
+00005514	.text:check_key+B2      	jnz     short loc_7FF72EE414ED  	                                        	
+00005514	.text:check_key:loc_7FF72EE414ED	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A00E                    	
+00005514	.text:check_key+61      	movzx   eax, byte ptr [rax]     	RAX=000000000000002D                    	
+00005514	.text:check_key+64      	cmp     al, 2Dh ; '-'           	ZF=1                                    	
+00005514	.text:check_key+66      	jz      short loc_7FF72EE41534  	                                        	
+00005514	.text:check_key:loc_7FF72EE41534	add     [rbp+p_0], 1            	ZF=0                                    	
+00005514	.text:check_key:loc_7FF72EE41539	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A00F                    	
+00005514	.text:check_key+AD      	movzx   eax, byte ptr [rax]     	RAX=0000000000000035                    	
+00005514	.text:check_key+B0      	test    al, al                  	                                        	
+00005514	.text:check_key+B2      	jnz     short loc_7FF72EE414ED  	                                        	
+00005514	.text:check_key:loc_7FF72EE414ED	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A00F                    	
+00005514	.text:check_key+61      	movzx   eax, byte ptr [rax]     	RAX=0000000000000035                    	
+00005514	.text:check_key+64      	cmp     al, 2Dh ; '-'           	PF=0 AF=1                               	
+00005514	.text:check_key+66      	jz      short loc_7FF72EE41534  	                                        	
+00005514	.text:check_key+68      	mov     edx, [rbp+total]        	                                        	
+00005514	.text:check_key+6B      	mov     eax, edx                	RAX=00000000000092F5                    	
+00005514	.text:check_key+6D      	shl     eax, 5                  	RAX=0000000000125EA0 PF=1 AF=0          	
+00005514	.text:check_key+70      	sub     eax, edx                	RAX=000000000011CBAB PF=0 AF=1          	
+00005514	.text:check_key+72      	mov     ecx, eax                	RCX=000000000011CBAB                    	
+00005514	.text:check_key+74      	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A00F                    	
+00005514	.text:check_key+78      	movzx   eax, byte ptr [rax]     	RAX=0000000000000035                    	
+00005514	.text:check_key+7B      	movzx   eax, al                 	                                        	
+00005514	.text:check_key+7E      	lea     edx, [rcx+rax]          	RDX=000000000011CBE0                    	
+00005514	.text:check_key+81      	mov     ecx, edx                	RCX=000000000011CBE0                    	
+00005514	.text:check_key+83      	mov     eax, 80078071h          	RAX=0000000080078071                    	
+00005514	.text:check_key+88      	imul    rax, rcx                	RAX=0008E67580EAFDE0 AF=0               	
+00005514	.text:check_key+8C      	shr     rax, 20h                	RAX=000000000008E675 CF=1               	
+00005514	.text:check_key+90      	shr     eax, 0Fh                	RAX=0000000000000011 PF=1               	
+00005514	.text:check_key+93      	mov     [rbp+total], eax        	                                        	
+00005514	.text:check_key+96      	mov     eax, [rbp+total]        	                                        	
+00005514	.text:check_key+99      	imul    eax, 0FFF1h             	RAX=000000000010FF01 CF=0 PF=0          	
+00005514	.text:check_key+9F      	sub     edx, eax                	RDX=000000000000CCDF AF=1               	
+00005514	.text:check_key+A1      	mov     [rbp+total], edx        	                                        	
+00005514	.text:check_key:loc_7FF72EE41534	add     [rbp+p_0], 1            	                                        	
+00005514	.text:check_key:loc_7FF72EE41539	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A010                    	
+00005514	.text:check_key+AD      	movzx   eax, byte ptr [rax]     	RAX=0000000000000036                    	
+00005514	.text:check_key+B0      	test    al, al                  	PF=1 AF=0                               	
+00005514	.text:check_key+B2      	jnz     short loc_7FF72EE414ED  	                                        	
+00005514	.text:check_key:loc_7FF72EE414ED	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A010                    	
+00005514	.text:check_key+61      	movzx   eax, byte ptr [rax]     	RAX=0000000000000036                    	
+00005514	.text:check_key+64      	cmp     al, 2Dh ; '-'           	AF=1                                    	
+00005514	.text:check_key+66      	jz      short loc_7FF72EE41534  	                                        	
+00005514	.text:check_key+68      	mov     edx, [rbp+total]        	                                        	
+00005514	.text:check_key+6B      	mov     eax, edx                	RAX=000000000000CCDF                    	
+00005514	.text:check_key+6D      	shl     eax, 5                  	RAX=0000000000199BE0 PF=0 AF=0          	
+00005514	.text:check_key+70      	sub     eax, edx                	RAX=000000000018CF01 AF=1               	
+00005514	.text:check_key+72      	mov     ecx, eax                	RCX=000000000018CF01                    	
+00005514	.text:check_key+74      	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A010                    	
+00005514	.text:check_key+78      	movzx   eax, byte ptr [rax]     	RAX=0000000000000036                    	
+00005514	.text:check_key+7B      	movzx   eax, al                 	                                        	
+00005514	.text:check_key+7E      	lea     edx, [rcx+rax]          	RDX=000000000018CF37                    	
+00005514	.text:check_key+81      	mov     ecx, edx                	RCX=000000000018CF37                    	
+00005514	.text:check_key+83      	mov     eax, 80078071h          	RAX=0000000080078071                    	
+00005514	.text:check_key+88      	imul    rax, rcx                	RAX=000C68559D0FF747 PF=1 AF=0          	
+00005514	.text:check_key+8C      	shr     rax, 20h                	RAX=00000000000C6855 CF=1               	
+00005514	.text:check_key+90      	shr     eax, 0Fh                	RAX=0000000000000018                    	
+00005514	.text:check_key+93      	mov     [rbp+total], eax        	                                        	
+00005514	.text:check_key+96      	mov     eax, [rbp+total]        	                                        	
+00005514	.text:check_key+99      	imul    eax, 0FFF1h             	RAX=000000000017FE98 CF=0 PF=0          	
+00005514	.text:check_key+9F      	sub     edx, eax                	RDX=000000000000D09F PF=1 AF=1          	
+00005514	.text:check_key+A1      	mov     [rbp+total], edx        	                                        	
+00005514	.text:check_key:loc_7FF72EE41534	add     [rbp+p_0], 1            	AF=0                                    	
+00005514	.text:check_key:loc_7FF72EE41539	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A011                    	
+00005514	.text:check_key+AD      	movzx   eax, byte ptr [rax]     	RAX=0000000000000037                    	
+00005514	.text:check_key+B0      	test    al, al                  	PF=0                                    	
+00005514	.text:check_key+B2      	jnz     short loc_7FF72EE414ED  	                                        	
+00005514	.text:check_key:loc_7FF72EE414ED	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A011                    	
+00005514	.text:check_key+61      	movzx   eax, byte ptr [rax]     	RAX=0000000000000037                    	
+00005514	.text:check_key+64      	cmp     al, 2Dh ; '-'           	PF=1 AF=1                               	
+00005514	.text:check_key+66      	jz      short loc_7FF72EE41534  	                                        	
+00005514	.text:check_key+68      	mov     edx, [rbp+total]        	                                        	
+00005514	.text:check_key+6B      	mov     eax, edx                	RAX=000000000000D09F                    	
+00005514	.text:check_key+6D      	shl     eax, 5                  	RAX=00000000001A13E0 PF=0 AF=0          	
+00005514	.text:check_key+70      	sub     eax, edx                	RAX=0000000000194341 PF=1 AF=1          	
+00005514	.text:check_key+72      	mov     ecx, eax                	RCX=0000000000194341                    	
+00005514	.text:check_key+74      	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A011                    	
+00005514	.text:check_key+78      	movzx   eax, byte ptr [rax]     	RAX=0000000000000037                    	
+00005514	.text:check_key+7B      	movzx   eax, al                 	                                        	
+00005514	.text:check_key+7E      	lea     edx, [rcx+rax]          	RDX=0000000000194378                    	
+00005514	.text:check_key+81      	mov     ecx, edx                	RCX=0000000000194378                    	
+00005514	.text:check_key+83      	mov     eax, 80078071h          	RAX=0000000080078071                    	
+00005514	.text:check_key+88      	imul    rax, rcx                	RAX=000CA279852AC7F8 PF=0 AF=0          	
+00005514	.text:check_key+8C      	shr     rax, 20h                	RAX=00000000000CA279 CF=1               	
+00005514	.text:check_key+90      	shr     eax, 0Fh                	RAX=0000000000000019 CF=0               	
+00005514	.text:check_key+93      	mov     [rbp+total], eax        	                                        	
+00005514	.text:check_key+96      	mov     eax, [rbp+total]        	                                        	
+00005514	.text:check_key+99      	imul    eax, 0FFF1h             	RAX=000000000018FE89                    	
+00005514	.text:check_key+9F      	sub     edx, eax                	RDX=00000000000044EF AF=1               	
+00005514	.text:check_key+A1      	mov     [rbp+total], edx        	                                        	
+00005514	.text:check_key:loc_7FF72EE41534	add     [rbp+p_0], 1            	PF=1 AF=0                               	
+00005514	.text:check_key:loc_7FF72EE41539	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A012                    	
+00005514	.text:check_key+AD      	movzx   eax, byte ptr [rax]     	RAX=0000000000000038                    	
+00005514	.text:check_key+B0      	test    al, al                  	PF=0                                    	
+00005514	.text:check_key+B2      	jnz     short loc_7FF72EE414ED  	                                        	
+00005514	.text:check_key:loc_7FF72EE414ED	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A012                    	
+00005514	.text:check_key+61      	movzx   eax, byte ptr [rax]     	RAX=0000000000000038                    	
+00005514	.text:check_key+64      	cmp     al, 2Dh ; '-'           	AF=1                                    	
+00005514	.text:check_key+66      	jz      short loc_7FF72EE41534  	                                        	
+00005514	.text:check_key+68      	mov     edx, [rbp+total]        	                                        	
+00005514	.text:check_key+6B      	mov     eax, edx                	RAX=00000000000044EF                    	
+00005514	.text:check_key+6D      	shl     eax, 5                  	RAX=0000000000089DE0 AF=0               	
+00005514	.text:check_key+70      	sub     eax, edx                	RAX=00000000000858F1 AF=1               	
+00005514	.text:check_key+72      	mov     ecx, eax                	RCX=00000000000858F1                    	
+00005514	.text:check_key+74      	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A012                    	
+00005514	.text:check_key+78      	movzx   eax, byte ptr [rax]     	RAX=0000000000000038                    	
+00005514	.text:check_key+7B      	movzx   eax, al                 	                                        	
+00005514	.text:check_key+7E      	lea     edx, [rcx+rax]          	RDX=0000000000085929                    	
+00005514	.text:check_key+81      	mov     ecx, edx                	RCX=0000000000085929                    	
+00005514	.text:check_key+83      	mov     eax, 80078071h          	RAX=0000000080078071                    	
+00005514	.text:check_key+88      	imul    rax, rcx                	RAX=00042CD32062DB19 AF=0               	
+00005514	.text:check_key+8C      	shr     rax, 20h                	RAX=0000000000042CD3                    	
+00005514	.text:check_key+90      	shr     eax, 0Fh                	RAX=0000000000000008                    	
+00005514	.text:check_key+93      	mov     [rbp+total], eax        	                                        	
+00005514	.text:check_key+96      	mov     eax, [rbp+total]        	                                        	
+00005514	.text:check_key+99      	imul    eax, 0FFF1h             	RAX=000000000007FF88 PF=1               	
+00005514	.text:check_key+9F      	sub     edx, eax                	RDX=00000000000059A1 PF=0               	
+00005514	.text:check_key+A1      	mov     [rbp+total], edx        	                                        	
+00005514	.text:check_key:loc_7FF72EE41534	add     [rbp+p_0], 1            	                                        	
+00005514	.text:check_key:loc_7FF72EE41539	mov     rax, [rbp+p_0]          	RAX=00007FF72EE4A013                    	
+00005514	.text:check_key+AD      	movzx   eax, byte ptr [rax]     	RAX=0000000000000000                    	
+00005514	.text:check_key+B0      	test    al, al                  	PF=1 ZF=1                               	
+00005514	.text:check_key+B2      	jnz     short loc_7FF72EE414ED  	                                        	
+00005514	.text:check_key+B4      	mov     ecx, [rbp+total]        	RCX=00000000000059A1                    	
+00005514	.text:check_key+B7      	mov     eax, ecx                	RAX=00000000000059A1                    	
+00005514	.text:check_key+B9      	imul    rax, 24924925h          	RAX=00000CCDDB6DDD45 PF=0 ZF=0          	
+00005514	.text:check_key+C0      	shr     rax, 20h                	RAX=0000000000000CCD CF=1               	
+00005514	.text:check_key+C4      	mov     edx, ecx                	                                        	
+00005514	.text:check_key+C6      	sub     edx, eax                	RDX=0000000000004CD4 CF=0 PF=1 AF=1     	
+00005514	.text:check_key+C8      	shr     edx, 1                  	RDX=000000000000266A AF=0               	
+00005514	.text:check_key+CA      	add     eax, edx                	RAX=0000000000003337 PF=0 AF=1          	
+00005514	.text:check_key+CC      	shr     eax, 2                  	RAX=0000000000000CCD CF=1 AF=0          	
+00005514	.text:check_key+CF      	mov     edx, eax                	RDX=0000000000000CCD                    	
+00005514	.text:check_key+D1      	shl     edx, 3                  	RDX=0000000000006668 CF=0               	
+00005514	.text:check_key+D4      	sub     edx, eax                	RDX=000000000000599B AF=1               	
+00005514	.text:check_key+D6      	mov     eax, ecx                	RAX=00000000000059A1                    	
+00005514	.text:check_key+D8      	sub     eax, edx                	RAX=0000000000000006 PF=1               	
+00005514	.text:check_key+DA      	cmp     eax, 3                  	AF=0                                    	
+00005514	.text:check_key+DD      	setz    al                      	RAX=0000000000000000                    	
+00005514	.text:check_key+E0      	movzx   eax, al                 	                                        	
+00005514	.text:check_key:loc_7FF72EE41573	add     rsp, 20h                	RSP=000000ECFD7FFBE0 PF=0               	
+00005514	.text:check_key+E7      	pop     rbp                     	RBP=000000ECFD7FFC20 RSP=000000ECFD7FFBE8	
+00005514	.text:check_key+E8      	retn                            	RSP=000000ECFD7FFBF0                    	
+00005514	.text:main+24           	test    eax, eax                	PF=1 ZF=1                               	
+00005514	.text:main+26           	jz      short loc_7FF72EE415AA  	                                        	
+00005514	.text:main:loc_7FF72EE415AA	lea     rax, aInvalid; \"invalid\"	RAX=00007FF72EE4A01A                    	
+00005514	.text:main:loc_7FF72EE415B1	lea     rcx, aCheckKeyS; \"check_key: %s\\n\"	RCX=00007FF72EE4A022                    	
+00005514	.text:main+3F           	mov     rdx, rax                	RDX=00007FF72EE4A01A                    	
+00005514	.text:main+42           	call    __mingw_printf          	RSP=000000ECFD7FFBE8                    	
+00005514	.text:__mingw_printf    	push    rsi                     	RSP=000000ECFD7FFBE0                    	
+00005514	.text:__mingw_printf+1  	push    rbx                     	RSP=000000ECFD7FFBD8                    	
+00005514	.text:__mingw_printf+2  	sub     rsp, 48h                	RSP=000000ECFD7FFB90 ZF=0               	
+00005514	.text:__mingw_printf+6  	mov     rbx, rcx                	RBX=00007FF72EE4A022                    	
+00005514	.text:__mingw_printf+9  	lea     rax, [rsp+58h+arg_8]    	RAX=000000ECFD7FFBF8                    	
+00005514	.text:__mingw_printf+E  	mov     ecx, 1; Ix              	RCX=0000000000000001                    	
+00005514	.text:__mingw_printf+13 	mov     [rsp+58h+arg_8], rdx    	                                        	
+00005514	.text:__mingw_printf+18 	mov     [rsp+58h+arg_10], r8    	                                        	
+00005514	.text:__mingw_printf+1D 	mov     [rsp+58h+arg_18], r9    	                                        	
+00005514	.text:__mingw_printf+22 	mov     [rsp+58h+var_20], rax   	                                        	
+00005514	.text:__mingw_printf+27 	call    __acrt_iob_func         	RSP=000000ECFD7FFB88                    	
+00005514	.text:__acrt_iob_func   	push    rbx                     	RSP=000000ECFD7FFB80                    	
+00005514	.text:__acrt_iob_func+1 	sub     rsp, 20h                	RSP=000000ECFD7FFB60                    	
+00005514	.text:__acrt_iob_func+5 	mov     ebx, ecx                	RBX=0000000000000001                    	
+00005514	.text:__acrt_iob_func+7 	call    __iob_func_0            	RSP=000000ECFD7FFB58                    	
+00005514	.text:__iob_func_0      	jmp     cs:__imp___iob_func; msvcrt	RAX=00007FF864A2DA00 RSP=000000ECFD7FFB60 EFL=00000204	
+00005514	.text:__acrt_iob_func+C 	mov     ecx, ebx                	EFL=00000206                            	
+00005514	.text:__acrt_iob_func+E 	lea     rdx, [rcx+rcx*2]        	RDX=0000000000000003                    	
+00005514	.text:__acrt_iob_func+12	shl     rdx, 4                  	RDX=0000000000000030                    	
+00005514	.text:__acrt_iob_func+16	add     rax, rdx                	RAX=00007FF864A2DA30                    	
+00005514	.text:__acrt_iob_func+19	add     rsp, 20h                	RSP=000000ECFD7FFB80 PF=0               	
+00005514	.text:__acrt_iob_func+1D	pop     rbx                     	RBX=00007FF72EE4A022 RSP=000000ECFD7FFB88	
+00005514	.text:__acrt_iob_func+1E	retn                            	RSP=000000ECFD7FFB90                    	
+00005514	.text:__mingw_printf+2C 	mov     rcx, rax; Stream        	RCX=00007FF864A2DA30                    	
+00005514	.text:__mingw_printf+2F 	call    _lock_file              	RSP=000000ECFD7FFB88                    	
+00005514	.text:_lock_file        	push    rbx                     	RSP=000000ECFD7FFB80                    	
+00005514	.text:_lock_file+1      	sub     rsp, 20h                	RSP=000000ECFD7FFB60 PF=1               	
+00005514	.text:_lock_file+5      	mov     rbx, rcx                	RBX=00007FF864A2DA30                    	
+00005514	.text:_lock_file+8      	xor     ecx, ecx; Ix            	RCX=0000000000000000 ZF=1               	
+00005514	.text:_lock_file+A      	call    __acrt_iob_func         	RSP=000000ECFD7FFB58                    	
+00005514	.text:__acrt_iob_func   	push    rbx                     	RSP=000000ECFD7FFB50                    	
+00005514	.text:__acrt_iob_func+1 	sub     rsp, 20h                	RSP=000000ECFD7FFB30 ZF=0               	
+00005514	.text:__acrt_iob_func+5 	mov     ebx, ecx                	RBX=0000000000000000                    	
+00005514	.text:__acrt_iob_func+7 	call    __iob_func_0            	RSP=000000ECFD7FFB28                    	
+00005514	.text:__iob_func_0      	jmp     cs:__imp___iob_func; msvcrt	RAX=00007FF864A2DA00 RSP=000000ECFD7FFB30 EFL=00000204	
+00005514	.text:__acrt_iob_func+C 	mov     ecx, ebx                	EFL=00000206                            	
+00005514	.text:__acrt_iob_func+E 	lea     rdx, [rcx+rcx*2]        	RDX=0000000000000000                    	
+00005514	.text:__acrt_iob_func+12	shl     rdx, 4                  	ZF=1                                    	
+00005514	.text:__acrt_iob_func+16	add     rax, rdx                	ZF=0                                    	
+00005514	.text:__acrt_iob_func+19	add     rsp, 20h                	RSP=000000ECFD7FFB50                    	
+00005514	.text:__acrt_iob_func+1D	pop     rbx                     	RBX=00007FF864A2DA30 RSP=000000ECFD7FFB58	
+00005514	.text:__acrt_iob_func+1E	retn                            	RSP=000000ECFD7FFB60                    	
+00005514	.text:_lock_file+F      	cmp     rbx, rax                	                                        	
+00005514	.text:_lock_file+12     	jb      short loc_7FF72EE484A3  	                                        	
+00005514	.text:_lock_file+14     	mov     ecx, 13h; Ix            	RCX=0000000000000013                    	
+00005514	.text:_lock_file+19     	call    __acrt_iob_func         	RSP=000000ECFD7FFB58                    	
+00005514	.text:__acrt_iob_func   	push    rbx                     	RSP=000000ECFD7FFB50                    	
+00005514	.text:__acrt_iob_func+1 	sub     rsp, 20h                	RSP=000000ECFD7FFB30                    	
+00005514	.text:__acrt_iob_func+5 	mov     ebx, ecx                	RBX=0000000000000013                    	
+00005514	.text:__acrt_iob_func+7 	call    __iob_func_0            	RSP=000000ECFD7FFB28                    	
+00005514	.text:__iob_func_0      	jmp     cs:__imp___iob_func; msvcrt	RSP=000000ECFD7FFB30 EFL=00000204       	
+00005514	.text:__acrt_iob_func+C 	mov     ecx, ebx                	EFL=00000206                            	
+00005514	.text:__acrt_iob_func+E 	lea     rdx, [rcx+rcx*2]        	RDX=0000000000000039                    	
+00005514	.text:__acrt_iob_func+12	shl     rdx, 4                  	RDX=0000000000000390                    	
+00005514	.text:__acrt_iob_func+16	add     rax, rdx                	RAX=00007FF864A2DD90                    	
+00005514	.text:__acrt_iob_func+19	add     rsp, 20h                	RSP=000000ECFD7FFB50                    	
+00005514	.text:__acrt_iob_func+1D	pop     rbx                     	RBX=00007FF864A2DA30 RSP=000000ECFD7FFB58	
+00005514	.text:__acrt_iob_func+1E	retn                            	RSP=000000ECFD7FFB60                    	
+00005514	.text:_lock_file+1E     	cmp     rax, rbx                	                                        	
+00005514	.text:_lock_file+21     	jnb     short loc_7FF72EE484B8  	                                        	
+00005514	.text:_lock_file:loc_7FF72EE484B8	xor     ecx, ecx; Ix            	RCX=0000000000000000 ZF=1               	
+00005514	.text:_lock_file+3A     	call    __acrt_iob_func         	RSP=000000ECFD7FFB58                    	
+00005514	.text:__acrt_iob_func   	push    rbx                     	RSP=000000ECFD7FFB50                    	
+00005514	.text:__acrt_iob_func+1 	sub     rsp, 20h                	RSP=000000ECFD7FFB30 ZF=0               	
+00005514	.text:__acrt_iob_func+5 	mov     ebx, ecx                	RBX=0000000000000000                    	
+00005514	.text:__acrt_iob_func+7 	call    __iob_func_0            	RSP=000000ECFD7FFB28                    	
+00005514	.text:__iob_func_0      	jmp     cs:__imp___iob_func; msvcrt	RAX=00007FF864A2DA00 RSP=000000ECFD7FFB30 EFL=00000204	
+00005514	.text:__acrt_iob_func+C 	mov     ecx, ebx                	EFL=00000206                            	
+00005514	.text:__acrt_iob_func+E 	lea     rdx, [rcx+rcx*2]        	RDX=0000000000000000                    	
+00005514	.text:__acrt_iob_func+12	shl     rdx, 4                  	ZF=1                                    	
+00005514	.text:__acrt_iob_func+16	add     rax, rdx                	ZF=0                                    	
+00005514	.text:__acrt_iob_func+19	add     rsp, 20h                	RSP=000000ECFD7FFB50                    	
+00005514	.text:__acrt_iob_func+1D	pop     rbx                     	RBX=00007FF864A2DA30 RSP=000000ECFD7FFB58	
+00005514	.text:__acrt_iob_func+1E	retn                            	RSP=000000ECFD7FFB60                    	
+00005514	.text:_lock_file+3F     	mov     rdx, rax                	RDX=00007FF864A2DA00                    	
+00005514	.text:_lock_file+42     	mov     rax, rbx                	RAX=00007FF864A2DA30                    	
+00005514	.text:_lock_file+45     	sub     rax, rdx                	RAX=0000000000000030                    	
+00005514	.text:_lock_file+48     	sar     rax, 4                  	RAX=0000000000000003                    	
+00005514	.text:_lock_file+4C     	imul    eax, 0AAAAAAABh         	RAX=0000000000000001 CF=1 PF=0 OF=1     	
+00005514	.text:_lock_file+52     	lea     ecx, [rax+10h]          	RCX=0000000000000011                    	
+00005514	.text:_lock_file+55     	call    _lock                   	RSP=000000ECFD7FFB58                    	
+00005514	.text:_lock             	jmp     cs:__imp__lock; msvcrt  	RAX=0000000000000000 RCX=0000000000000000 RDX=000002CFDD040000 RSP=000000ECFD7FFB60 R8=000002CFDD040000 R9=000000ECFD56E000 EFL=00000204 CF=0 PF=1 OF=0	
+00005514	.text:_lock_file+5A     	or      dword ptr [rbx+18h], 8000h	EFL=00000202 PF=0                       	
+00005514	.text:_lock_file+61     	add     rsp, 20h                	RSP=000000ECFD7FFB80                    	
+00005514	.text:_lock_file+65     	pop     rbx                     	RBX=00007FF72EE4A022 RSP=000000ECFD7FFB88	
+00005514	.text:_lock_file+66     	retn                            	RSP=000000ECFD7FFB90                    	
+00005514	.text:__mingw_printf+34 	mov     rsi, [rsp+58h+var_20]   	RSI=000000ECFD7FFBF8                    	
+00005514	.text:__mingw_printf+39 	mov     ecx, 1; Ix              	RCX=0000000000000001                    	
+00005514	.text:__mingw_printf+3E 	call    __acrt_iob_func         	RSP=000000ECFD7FFB88                    	
+00005514	.text:__acrt_iob_func   	push    rbx                     	RSP=000000ECFD7FFB80                    	
+00005514	.text:__acrt_iob_func+1 	sub     rsp, 20h                	RSP=000000ECFD7FFB60 PF=1               	
+00005514	.text:__acrt_iob_func+5 	mov     ebx, ecx                	RBX=0000000000000001                    	
+00005514	.text:__acrt_iob_func+7 	call    __iob_func_0            	RSP=000000ECFD7FFB58                    	
+00005514	.text:__iob_func_0      	jmp     cs:__imp___iob_func; msvcrt	RAX=00007FF864A2DA00 RSP=000000ECFD7FFB60 EFL=00000204	
+00005514	.text:__acrt_iob_func+C 	mov     ecx, ebx                	EFL=00000206                            	
+00005514	.text:__acrt_iob_func+E 	lea     rdx, [rcx+rcx*2]        	RDX=0000000000000003                    	
+00005514	.text:__acrt_iob_func+12	shl     rdx, 4                  	RDX=0000000000000030                    	
+00005514	.text:__acrt_iob_func+16	add     rax, rdx                	RAX=00007FF864A2DA30                    	
+00005514	.text:__acrt_iob_func+19	add     rsp, 20h                	RSP=000000ECFD7FFB80 PF=0               	
+00005514	.text:__acrt_iob_func+1D	pop     rbx                     	RBX=00007FF72EE4A022 RSP=000000ECFD7FFB88	
+00005514	.text:__acrt_iob_func+1E	retn                            	RSP=000000ECFD7FFB90                    	
+00005514	.text:__mingw_printf+43 	mov     r9, rbx                 	R9=00007FF72EE4A022                     	
+00005514	.text:__mingw_printf+46 	xor     r8d, r8d                	R8=0000000000000000 PF=1 ZF=1           	
+00005514	.text:__mingw_printf+49 	mov     ecx, 6000h              	RCX=0000000000006000                    	
+00005514	.text:__mingw_printf+4E 	mov     [rsp+58h+var_38], rsi   	                                        	
+00005514	.text:__mingw_printf+53 	mov     rdx, rax                	RDX=00007FF864A2DA30                    	
+00005514	.text:__mingw_printf+56 	call    __mingw_pformat         	RSP=000000ECFD7FFB88                    	
+00005514	.text:__mingw_pformat   	push    r15                     	RSP=000000ECFD7FFB80                    	
+00005514	.text:__mingw_pformat+2 	push    r14                     	RSP=000000ECFD7FFB78                    	
+00005514	.text:__mingw_pformat+4 	push    r13                     	RSP=000000ECFD7FFB70                    	
+00005514	.text:__mingw_pformat+6 	push    r12                     	RSP=000000ECFD7FFB68                    	
+00005514	.text:__mingw_pformat+8 	push    rbp                     	RSP=000000ECFD7FFB60                    	
+00005514	.text:__mingw_pformat+9 	push    rdi                     	RSP=000000ECFD7FFB58                    	
+00005514	.text:__mingw_pformat+A 	push    rsi                     	RSP=000000ECFD7FFB50                    	
+00005514	.text:__mingw_pformat+B 	push    rbx                     	RSP=000000ECFD7FFB48                    	
+00005514	.text:__mingw_pformat+C 	sub     rsp, 0A8h               	RSP=000000ECFD7FFAA0 ZF=0               	
+00005514	.text:__mingw_pformat+13	mov     rbp, [rsp+0E8h+arg_20]  	RBP=000000ECFD7FFBF8                    	
+00005514	.text:__mingw_pformat+1B	mov     rbx, r9                 	                                        	
+00005514	.text:__mingw_pformat+1E	mov     edi, ecx                	RDI=0000000000006000                    	
+00005514	.text:__mingw_pformat+20	mov     r12, rdx                	R12=00007FF864A2DA30                    	
+00005514	.text:__mingw_pformat+23	mov     esi, r8d                	RSI=0000000000000000                    	
+00005514	.text:__mingw_pformat+26	call    _errno                  	RSP=000000ECFD7FFA98                    	
+00005514	.text:_errno            	jmp     cs:__imp__errno; msvcrt 	RAX=000002CFDD4A0890 RCX=000002CFDD4A0880 RDX=00007FF864A2E280 RSP=000000ECFD7FFAA0 R8=0000000000000001 R9=000000ECFD7FFA48 EFL=00000200 PF=0	
+00005514	.text:__mingw_pformat+2B	movsx   ecx, byte ptr [rbx]     	RCX=0000000000000063 EFL=00000202       	
+00005514	.text:__mingw_pformat+2E	and     edi, 6000h              	PF=1                                    	
+00005514	.text:__mingw_pformat+34	xor     edx, edx                	RDX=0000000000000000 ZF=1               	
+00005514	.text:__mingw_pformat+36	mov     r15d, [rax]             	R15=0000000000000000                    	
+00005514	.text:__mingw_pformat+39	xor     eax, eax                	RAX=0000000000000000                    	
+00005514	.text:__mingw_pformat+3B	mov     [rsp+0E8h+Stream], r12  	                                        	
+00005514	.text:__mingw_pformat+40	mov     [rsp+0E8h+var_60], ax   	                                        	
+00005514	.text:__mingw_pformat+48	mov     eax, ecx                	RAX=0000000000000063                    	
+00005514	.text:__mingw_pformat+4A	mov     [rsp+0E8h+var_70], edi  	                                        	
+00005514	.text:__mingw_pformat+4E	mov     [rsp+0E8h+var_64], 0FFFFFFFDh	                                        	
+00005514	.text:__mingw_pformat+59	mov     [rsp+0E8h+var_5C], 0    	                                        	
+00005514	.text:__mingw_pformat+64	mov     [rsp+0E8h+var_58], dx   	                                        	
+00005514	.text:__mingw_pformat+6C	mov     [rsp+0E8h+var_54], 0    	                                        	
+00005514	.text:__mingw_pformat+77	mov     [rsp+0E8h+var_50], esi  	                                        	
+00005514	.text:__mingw_pformat+7E	mov     [rsp+0E8h+var_4C], 0FFFFFFFFh	                                        	
+00005514	.text:__mingw_pformat+89	test    ecx, ecx                	ZF=0                                    	
+00005514	.text:__mingw_pformat+8B	jz      loc_7FF72EE44B77        	                                        	
+00005514	.text:__mingw_pformat+91	add     rbx, 1                  	RBX=00007FF72EE4A023 PF=0               	
+00005514	.text:__mingw_pformat+95	lea     r12, jpt_7FF72EE44ADA   	R12=00007FF72EE4A3C0                    	
+00005514	.text:__mingw_pformat+9C	jmp     short loc_7FF72EE44A96  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A96	cmp     ecx, 25h ; '%'          	AF=1                                    	
+00005514	.text:__mingw_pformat+E9	jnz     short loc_7FF72EE44A50  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A50	mov     edx, [rsp+0E8h+var_70]  	RDX=0000000000006000                    	
+00005514	.text:__mingw_pformat+A4	mov     esi, [rsp+0E8h+var_54]  	                                        	
+00005514	.text:__mingw_pformat+AB	test    dh, 40h                 	AF=0                                    	
+00005514	.text:__mingw_pformat+AE	jnz     short loc_7FF72EE44A69  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A69	mov     r8, [rsp+0E8h+Stream]   	R8=00007FF864A2DA30                     	
+00005514	.text:__mingw_pformat+BE	and     dh, 20h                 	RDX=0000000000002000                    	
+00005514	.text:__mingw_pformat+C1	jnz     short loc_7FF72EE44AE0  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44AE0	mov     rdx, r8; Stream         	RDX=00007FF864A2DA30                    	
+00005514	.text:__mingw_pformat+133	call    fputc                   	RSP=000000ECFD7FFA98                    	
+00005514	.text:fputc             	jmp     cs:__imp_fputc; msvcrt  	RCX=00007FF864A2D710 RDX=0000000000000001 RSP=000000ECFD7FFAA0 R8=7FFFFFFFFFFFFFFC R9=00007FF864A30500 R10=0000000000000000 R11=0000000000000246 EFL=00000204 PF=1	
+00005514	.text:__mingw_pformat+138	jmp     short loc_7FF72EE44A7A  	EFL=00000206                            	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A7A	add     esi, 1                  	RSI=0000000000000001 PF=0               	
+00005514	.text:__mingw_pformat+CD	mov     [rsp+0E8h+var_54], esi  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A84	movzx   eax, byte ptr [rbx]     	RAX=0000000000000068                    	
+00005514	.text:__mingw_pformat+D7	add     rbx, 1                  	RBX=00007FF72EE4A024 PF=1               	
+00005514	.text:__mingw_pformat+DB	movsx   ecx, al; Character      	RCX=0000000000000068                    	
+00005514	.text:__mingw_pformat+DE	test    ecx, ecx                	PF=0                                    	
+00005514	.text:__mingw_pformat+E0	jz      loc_7FF72EE44B70        	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A96	cmp     ecx, 25h ; '%'          	                                        	
+00005514	.text:__mingw_pformat+E9	jnz     short loc_7FF72EE44A50  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A50	mov     edx, [rsp+0E8h+var_70]  	RDX=0000000000006000                    	
+00005514	.text:__mingw_pformat+A4	mov     esi, [rsp+0E8h+var_54]  	                                        	
+00005514	.text:__mingw_pformat+AB	test    dh, 40h                 	                                        	
+00005514	.text:__mingw_pformat+AE	jnz     short loc_7FF72EE44A69  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A69	mov     r8, [rsp+0E8h+Stream]   	R8=00007FF864A2DA30                     	
+00005514	.text:__mingw_pformat+BE	and     dh, 20h                 	RDX=0000000000002000                    	
+00005514	.text:__mingw_pformat+C1	jnz     short loc_7FF72EE44AE0  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44AE0	mov     rdx, r8; Stream         	RDX=00007FF864A2DA30                    	
+00005514	.text:__mingw_pformat+133	call    fputc                   	RSP=000000ECFD7FFA98                    	
+00005514	.text:fputc             	jmp     cs:__imp_fputc; msvcrt  	RCX=00007FF864A2D710 RDX=0000000000000001 RSP=000000ECFD7FFAA0 R8=7FFFFFFFFFFFFFFC EFL=00000204 PF=1	
+00005514	.text:__mingw_pformat+138	jmp     short loc_7FF72EE44A7A  	EFL=00000206                            	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A7A	add     esi, 1                  	RSI=0000000000000002 PF=0               	
+00005514	.text:__mingw_pformat+CD	mov     [rsp+0E8h+var_54], esi  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A84	movzx   eax, byte ptr [rbx]     	RAX=0000000000000065                    	
+00005514	.text:__mingw_pformat+D7	add     rbx, 1                  	RBX=00007FF72EE4A025                    	
+00005514	.text:__mingw_pformat+DB	movsx   ecx, al; Character      	RCX=0000000000000065                    	
+00005514	.text:__mingw_pformat+DE	test    ecx, ecx                	PF=1                                    	
+00005514	.text:__mingw_pformat+E0	jz      loc_7FF72EE44B70        	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A96	cmp     ecx, 25h ; '%'          	PF=0                                    	
+00005514	.text:__mingw_pformat+E9	jnz     short loc_7FF72EE44A50  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A50	mov     edx, [rsp+0E8h+var_70]  	RDX=0000000000006000                    	
+00005514	.text:__mingw_pformat+A4	mov     esi, [rsp+0E8h+var_54]  	                                        	
+00005514	.text:__mingw_pformat+AB	test    dh, 40h                 	                                        	
+00005514	.text:__mingw_pformat+AE	jnz     short loc_7FF72EE44A69  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A69	mov     r8, [rsp+0E8h+Stream]   	R8=00007FF864A2DA30                     	
+00005514	.text:__mingw_pformat+BE	and     dh, 20h                 	RDX=0000000000002000                    	
+00005514	.text:__mingw_pformat+C1	jnz     short loc_7FF72EE44AE0  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44AE0	mov     rdx, r8; Stream         	RDX=00007FF864A2DA30                    	
+00005514	.text:__mingw_pformat+133	call    fputc                   	RSP=000000ECFD7FFA98                    	
+00005514	.text:fputc             	jmp     cs:__imp_fputc; msvcrt  	RCX=00007FF864A2D710 RDX=0000000000000001 RSP=000000ECFD7FFAA0 R8=7FFFFFFFFFFFFFFC EFL=00000204 PF=1	
+00005514	.text:__mingw_pformat+138	jmp     short loc_7FF72EE44A7A  	EFL=00000206                            	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A7A	add     esi, 1                  	RSI=0000000000000003                    	
+00005514	.text:__mingw_pformat+CD	mov     [rsp+0E8h+var_54], esi  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A84	movzx   eax, byte ptr [rbx]     	RAX=0000000000000063                    	
+00005514	.text:__mingw_pformat+D7	add     rbx, 1                  	RBX=00007FF72EE4A026 PF=0               	
+00005514	.text:__mingw_pformat+DB	movsx   ecx, al; Character      	RCX=0000000000000063                    	
+00005514	.text:__mingw_pformat+DE	test    ecx, ecx                	PF=1                                    	
+00005514	.text:__mingw_pformat+E0	jz      loc_7FF72EE44B70        	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A96	cmp     ecx, 25h ; '%'          	PF=0 AF=1                               	
+00005514	.text:__mingw_pformat+E9	jnz     short loc_7FF72EE44A50  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A50	mov     edx, [rsp+0E8h+var_70]  	RDX=0000000000006000                    	
+00005514	.text:__mingw_pformat+A4	mov     esi, [rsp+0E8h+var_54]  	                                        	
+00005514	.text:__mingw_pformat+AB	test    dh, 40h                 	AF=0                                    	
+00005514	.text:__mingw_pformat+AE	jnz     short loc_7FF72EE44A69  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A69	mov     r8, [rsp+0E8h+Stream]   	R8=00007FF864A2DA30                     	
+00005514	.text:__mingw_pformat+BE	and     dh, 20h                 	RDX=0000000000002000                    	
+00005514	.text:__mingw_pformat+C1	jnz     short loc_7FF72EE44AE0  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44AE0	mov     rdx, r8; Stream         	RDX=00007FF864A2DA30                    	
+00005514	.text:__mingw_pformat+133	call    fputc                   	RSP=000000ECFD7FFA98                    	
+00005514	.text:fputc             	jmp     cs:__imp_fputc; msvcrt  	RCX=00007FF864A2D710 RDX=0000000000000001 RSP=000000ECFD7FFAA0 R8=7FFFFFFFFFFFFFFC EFL=00000204 PF=1	
+00005514	.text:__mingw_pformat+138	jmp     short loc_7FF72EE44A7A  	EFL=00000206                            	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A7A	add     esi, 1                  	RSI=0000000000000004 PF=0               	
+00005514	.text:__mingw_pformat+CD	mov     [rsp+0E8h+var_54], esi  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A84	movzx   eax, byte ptr [rbx]     	RAX=000000000000006B                    	
+00005514	.text:__mingw_pformat+D7	add     rbx, 1                  	RBX=00007FF72EE4A027 PF=1               	
+00005514	.text:__mingw_pformat+DB	movsx   ecx, al; Character      	RCX=000000000000006B                    	
+00005514	.text:__mingw_pformat+DE	test    ecx, ecx                	PF=0                                    	
+00005514	.text:__mingw_pformat+E0	jz      loc_7FF72EE44B70        	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A96	cmp     ecx, 25h ; '%'          	                                        	
+00005514	.text:__mingw_pformat+E9	jnz     short loc_7FF72EE44A50  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A50	mov     edx, [rsp+0E8h+var_70]  	RDX=0000000000006000                    	
+00005514	.text:__mingw_pformat+A4	mov     esi, [rsp+0E8h+var_54]  	                                        	
+00005514	.text:__mingw_pformat+AB	test    dh, 40h                 	                                        	
+00005514	.text:__mingw_pformat+AE	jnz     short loc_7FF72EE44A69  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A69	mov     r8, [rsp+0E8h+Stream]   	R8=00007FF864A2DA30                     	
+00005514	.text:__mingw_pformat+BE	and     dh, 20h                 	RDX=0000000000002000                    	
+00005514	.text:__mingw_pformat+C1	jnz     short loc_7FF72EE44AE0  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44AE0	mov     rdx, r8; Stream         	RDX=00007FF864A2DA30                    	
+00005514	.text:__mingw_pformat+133	call    fputc                   	RSP=000000ECFD7FFA98                    	
+00005514	.text:fputc             	jmp     cs:__imp_fputc; msvcrt  	RCX=00007FF864A2D710 RDX=0000000000000001 RSP=000000ECFD7FFAA0 R8=7FFFFFFFFFFFFFFC EFL=00000204 PF=1	
+00005514	.text:__mingw_pformat+138	jmp     short loc_7FF72EE44A7A  	EFL=00000206                            	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A7A	add     esi, 1                  	RSI=0000000000000005                    	
+00005514	.text:__mingw_pformat+CD	mov     [rsp+0E8h+var_54], esi  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A84	movzx   eax, byte ptr [rbx]     	RAX=000000000000005F                    	
+00005514	.text:__mingw_pformat+D7	add     rbx, 1                  	RBX=00007FF72EE4A028                    	
+00005514	.text:__mingw_pformat+DB	movsx   ecx, al; Character      	RCX=000000000000005F                    	
+00005514	.text:__mingw_pformat+DE	test    ecx, ecx                	                                        	
+00005514	.text:__mingw_pformat+E0	jz      loc_7FF72EE44B70        	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A96	cmp     ecx, 25h ; '%'          	                                        	
+00005514	.text:__mingw_pformat+E9	jnz     short loc_7FF72EE44A50  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A50	mov     edx, [rsp+0E8h+var_70]  	RDX=0000000000006000                    	
+00005514	.text:__mingw_pformat+A4	mov     esi, [rsp+0E8h+var_54]  	                                        	
+00005514	.text:__mingw_pformat+AB	test    dh, 40h                 	PF=0                                    	
+00005514	.text:__mingw_pformat+AE	jnz     short loc_7FF72EE44A69  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A69	mov     r8, [rsp+0E8h+Stream]   	R8=00007FF864A2DA30                     	
+00005514	.text:__mingw_pformat+BE	and     dh, 20h                 	RDX=0000000000002000                    	
+00005514	.text:__mingw_pformat+C1	jnz     short loc_7FF72EE44AE0  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44AE0	mov     rdx, r8; Stream         	RDX=00007FF864A2DA30                    	
+00005514	.text:__mingw_pformat+133	call    fputc                   	RSP=000000ECFD7FFA98                    	
+00005514	.text:fputc             	jmp     cs:__imp_fputc; msvcrt  	RCX=00007FF864A2D710 RDX=0000000000000001 RSP=000000ECFD7FFAA0 R8=7FFFFFFFFFFFFFFC EFL=00000204 PF=1	
+00005514	.text:__mingw_pformat+138	jmp     short loc_7FF72EE44A7A  	EFL=00000206                            	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A7A	add     esi, 1                  	RSI=0000000000000006                    	
+00005514	.text:__mingw_pformat+CD	mov     [rsp+0E8h+var_54], esi  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A84	movzx   eax, byte ptr [rbx]     	RAX=000000000000006B                    	
+00005514	.text:__mingw_pformat+D7	add     rbx, 1                  	RBX=00007FF72EE4A029 PF=0               	
+00005514	.text:__mingw_pformat+DB	movsx   ecx, al; Character      	RCX=000000000000006B                    	
+00005514	.text:__mingw_pformat+DE	test    ecx, ecx                	                                        	
+00005514	.text:__mingw_pformat+E0	jz      loc_7FF72EE44B70        	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A96	cmp     ecx, 25h ; '%'          	                                        	
+00005514	.text:__mingw_pformat+E9	jnz     short loc_7FF72EE44A50  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A50	mov     edx, [rsp+0E8h+var_70]  	RDX=0000000000006000                    	
+00005514	.text:__mingw_pformat+A4	mov     esi, [rsp+0E8h+var_54]  	                                        	
+00005514	.text:__mingw_pformat+AB	test    dh, 40h                 	                                        	
+00005514	.text:__mingw_pformat+AE	jnz     short loc_7FF72EE44A69  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A69	mov     r8, [rsp+0E8h+Stream]   	R8=00007FF864A2DA30                     	
+00005514	.text:__mingw_pformat+BE	and     dh, 20h                 	RDX=0000000000002000                    	
+00005514	.text:__mingw_pformat+C1	jnz     short loc_7FF72EE44AE0  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44AE0	mov     rdx, r8; Stream         	RDX=00007FF864A2DA30                    	
+00005514	.text:__mingw_pformat+133	call    fputc                   	RSP=000000ECFD7FFA98                    	
+00005514	.text:fputc             	jmp     cs:__imp_fputc; msvcrt  	RCX=00007FF864A2D710 RDX=0000000000000001 RSP=000000ECFD7FFAA0 R8=7FFFFFFFFFFFFFFC EFL=00000204 PF=1	
+00005514	.text:__mingw_pformat+138	jmp     short loc_7FF72EE44A7A  	EFL=00000206                            	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A7A	add     esi, 1                  	RSI=0000000000000007 PF=0               	
+00005514	.text:__mingw_pformat+CD	mov     [rsp+0E8h+var_54], esi  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A84	movzx   eax, byte ptr [rbx]     	RAX=0000000000000065                    	
+00005514	.text:__mingw_pformat+D7	add     rbx, 1                  	RBX=00007FF72EE4A02A                    	
+00005514	.text:__mingw_pformat+DB	movsx   ecx, al; Character      	RCX=0000000000000065                    	
+00005514	.text:__mingw_pformat+DE	test    ecx, ecx                	PF=1                                    	
+00005514	.text:__mingw_pformat+E0	jz      loc_7FF72EE44B70        	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A96	cmp     ecx, 25h ; '%'          	PF=0                                    	
+00005514	.text:__mingw_pformat+E9	jnz     short loc_7FF72EE44A50  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A50	mov     edx, [rsp+0E8h+var_70]  	RDX=0000000000006000                    	
+00005514	.text:__mingw_pformat+A4	mov     esi, [rsp+0E8h+var_54]  	                                        	
+00005514	.text:__mingw_pformat+AB	test    dh, 40h                 	                                        	
+00005514	.text:__mingw_pformat+AE	jnz     short loc_7FF72EE44A69  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A69	mov     r8, [rsp+0E8h+Stream]   	R8=00007FF864A2DA30                     	
+00005514	.text:__mingw_pformat+BE	and     dh, 20h                 	RDX=0000000000002000                    	
+00005514	.text:__mingw_pformat+C1	jnz     short loc_7FF72EE44AE0  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44AE0	mov     rdx, r8; Stream         	RDX=00007FF864A2DA30                    	
+00005514	.text:__mingw_pformat+133	call    fputc                   	RSP=000000ECFD7FFA98                    	
+00005514	.text:fputc             	jmp     cs:__imp_fputc; msvcrt  	RCX=00007FF864A2D710 RDX=0000000000000001 RSP=000000ECFD7FFAA0 R8=7FFFFFFFFFFFFFFC EFL=00000204 PF=1	
+00005514	.text:__mingw_pformat+138	jmp     short loc_7FF72EE44A7A  	EFL=00000206                            	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A7A	add     esi, 1                  	RSI=0000000000000008 PF=0               	
+00005514	.text:__mingw_pformat+CD	mov     [rsp+0E8h+var_54], esi  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A84	movzx   eax, byte ptr [rbx]     	RAX=0000000000000079                    	
+00005514	.text:__mingw_pformat+D7	add     rbx, 1                  	RBX=00007FF72EE4A02B PF=1               	
+00005514	.text:__mingw_pformat+DB	movsx   ecx, al; Character      	RCX=0000000000000079                    	
+00005514	.text:__mingw_pformat+DE	test    ecx, ecx                	PF=0                                    	
+00005514	.text:__mingw_pformat+E0	jz      loc_7FF72EE44B70        	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A96	cmp     ecx, 25h ; '%'          	                                        	
+00005514	.text:__mingw_pformat+E9	jnz     short loc_7FF72EE44A50  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A50	mov     edx, [rsp+0E8h+var_70]  	RDX=0000000000006000                    	
+00005514	.text:__mingw_pformat+A4	mov     esi, [rsp+0E8h+var_54]  	                                        	
+00005514	.text:__mingw_pformat+AB	test    dh, 40h                 	                                        	
+00005514	.text:__mingw_pformat+AE	jnz     short loc_7FF72EE44A69  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A69	mov     r8, [rsp+0E8h+Stream]   	R8=00007FF864A2DA30                     	
+00005514	.text:__mingw_pformat+BE	and     dh, 20h                 	RDX=0000000000002000                    	
+00005514	.text:__mingw_pformat+C1	jnz     short loc_7FF72EE44AE0  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44AE0	mov     rdx, r8; Stream         	RDX=00007FF864A2DA30                    	
+00005514	.text:__mingw_pformat+133	call    fputc                   	RSP=000000ECFD7FFA98                    	
+00005514	.text:fputc             	jmp     cs:__imp_fputc; msvcrt  	RCX=00007FF864A2D710 RDX=0000000000000001 RSP=000000ECFD7FFAA0 R8=7FFFFFFFFFFFFFFC EFL=00000204 PF=1	
+00005514	.text:__mingw_pformat+138	jmp     short loc_7FF72EE44A7A  	EFL=00000206                            	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A7A	add     esi, 1                  	RSI=0000000000000009                    	
+00005514	.text:__mingw_pformat+CD	mov     [rsp+0E8h+var_54], esi  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A84	movzx   eax, byte ptr [rbx]     	RAX=000000000000003A                    	
+00005514	.text:__mingw_pformat+D7	add     rbx, 1                  	RBX=00007FF72EE4A02C PF=0               	
+00005514	.text:__mingw_pformat+DB	movsx   ecx, al; Character      	RCX=000000000000003A                    	
+00005514	.text:__mingw_pformat+DE	test    ecx, ecx                	PF=1                                    	
+00005514	.text:__mingw_pformat+E0	jz      loc_7FF72EE44B70        	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A96	cmp     ecx, 25h ; '%'          	PF=0                                    	
+00005514	.text:__mingw_pformat+E9	jnz     short loc_7FF72EE44A50  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A50	mov     edx, [rsp+0E8h+var_70]  	RDX=0000000000006000                    	
+00005514	.text:__mingw_pformat+A4	mov     esi, [rsp+0E8h+var_54]  	                                        	
+00005514	.text:__mingw_pformat+AB	test    dh, 40h                 	                                        	
+00005514	.text:__mingw_pformat+AE	jnz     short loc_7FF72EE44A69  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A69	mov     r8, [rsp+0E8h+Stream]   	R8=00007FF864A2DA30                     	
+00005514	.text:__mingw_pformat+BE	and     dh, 20h                 	RDX=0000000000002000                    	
+00005514	.text:__mingw_pformat+C1	jnz     short loc_7FF72EE44AE0  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44AE0	mov     rdx, r8; Stream         	RDX=00007FF864A2DA30                    	
+00005514	.text:__mingw_pformat+133	call    fputc                   	RSP=000000ECFD7FFA98                    	
+00005514	.text:fputc             	jmp     cs:__imp_fputc; msvcrt  	RCX=00007FF864A2D710 RDX=0000000000000001 RSP=000000ECFD7FFAA0 R8=7FFFFFFFFFFFFFFC EFL=00000204 PF=1	
+00005514	.text:__mingw_pformat+138	jmp     short loc_7FF72EE44A7A  	EFL=00000206                            	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A7A	add     esi, 1                  	RSI=000000000000000A                    	
+00005514	.text:__mingw_pformat+CD	mov     [rsp+0E8h+var_54], esi  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A84	movzx   eax, byte ptr [rbx]     	RAX=0000000000000020                    	
+00005514	.text:__mingw_pformat+D7	add     rbx, 1                  	RBX=00007FF72EE4A02D                    	
+00005514	.text:__mingw_pformat+DB	movsx   ecx, al; Character      	RCX=0000000000000020                    	
+00005514	.text:__mingw_pformat+DE	test    ecx, ecx                	PF=0                                    	
+00005514	.text:__mingw_pformat+E0	jz      loc_7FF72EE44B70        	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A96	cmp     ecx, 25h ; '%'          	CF=1 AF=1 SF=1                          	
+00005514	.text:__mingw_pformat+E9	jnz     short loc_7FF72EE44A50  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A50	mov     edx, [rsp+0E8h+var_70]  	RDX=0000000000006000                    	
+00005514	.text:__mingw_pformat+A4	mov     esi, [rsp+0E8h+var_54]  	                                        	
+00005514	.text:__mingw_pformat+AB	test    dh, 40h                 	CF=0 AF=0 SF=0                          	
+00005514	.text:__mingw_pformat+AE	jnz     short loc_7FF72EE44A69  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A69	mov     r8, [rsp+0E8h+Stream]   	R8=00007FF864A2DA30                     	
+00005514	.text:__mingw_pformat+BE	and     dh, 20h                 	RDX=0000000000002000                    	
+00005514	.text:__mingw_pformat+C1	jnz     short loc_7FF72EE44AE0  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44AE0	mov     rdx, r8; Stream         	RDX=00007FF864A2DA30                    	
+00005514	.text:__mingw_pformat+133	call    fputc                   	RSP=000000ECFD7FFA98                    	
+00005514	.text:fputc             	jmp     cs:__imp_fputc; msvcrt  	RCX=00007FF864A2D710 RDX=0000000000000001 RSP=000000ECFD7FFAA0 R8=7FFFFFFFFFFFFFFC EFL=00000204 PF=1	
+00005514	.text:__mingw_pformat+138	jmp     short loc_7FF72EE44A7A  	EFL=00000206                            	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A7A	add     esi, 1                  	RSI=000000000000000B PF=0               	
+00005514	.text:__mingw_pformat+CD	mov     [rsp+0E8h+var_54], esi  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A84	movzx   eax, byte ptr [rbx]     	RAX=0000000000000025                    	
+00005514	.text:__mingw_pformat+D7	add     rbx, 1                  	RBX=00007FF72EE4A02E PF=1               	
+00005514	.text:__mingw_pformat+DB	movsx   ecx, al; Character      	RCX=0000000000000025                    	
+00005514	.text:__mingw_pformat+DE	test    ecx, ecx                	PF=0                                    	
+00005514	.text:__mingw_pformat+E0	jz      loc_7FF72EE44B70        	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A96	cmp     ecx, 25h ; '%'          	PF=1 ZF=1                               	
+00005514	.text:__mingw_pformat+E9	jnz     short loc_7FF72EE44A50  	                                        	
+00005514	.text:__mingw_pformat+EB	movzx   eax, byte ptr [rbx]     	RAX=0000000000000073                    	
+00005514	.text:__mingw_pformat+EE	mov     [rsp+0E8h+var_70], edi  	                                        	
+00005514	.text:__mingw_pformat+F2	mov     [rsp+0E8h+MaxCount], 0FFFFFFFFFFFFFFFFh	                                        	
+00005514	.text:__mingw_pformat+FB	test    al, al                  	PF=0 ZF=0                               	
+00005514	.text:__mingw_pformat+FD	jz      loc_7FF72EE44B70        	                                        	
+00005514	.text:__mingw_pformat+103	mov     rsi, rbx                	RSI=00007FF72EE4A02E                    	
+00005514	.text:__mingw_pformat+106	lea     r14, [rsp+0E8h+MaxCount]	R14=000000ECFD7FFB1C                    	
+00005514	.text:__mingw_pformat+10B	xor     r11d, r11d              	R11=0000000000000000 PF=1 ZF=1          	
+00005514	.text:__mingw_pformat+10E	xor     r10d, r10d              	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44AC1	lea     edx, [rax-20h]; switch 91 cases	RDX=0000000000000053                    	
+00005514	.text:__mingw_pformat+114	lea     r13, [rsi+1]            	R13=00007FF72EE4A02F                    	
+00005514	.text:__mingw_pformat+118	movsx   ecx, al                 	RCX=0000000000000073                    	
+00005514	.text:__mingw_pformat+11B	cmp     dl, 5Ah                 	CF=1 AF=1 ZF=0 SF=1                     	
+00005514	.text:__mingw_pformat+11E	ja      short def_7FF72EE44ADA; jumptable 00007FF72EE44ADA default case, cases 33,34,36,38,40,41,44,47,49-64,68,72,74,75,77-82,84-87,89-96,107,113,114,118,121	                                        	
+00005514	.text:__mingw_pformat+120	movzx   edx, dl                 	                                        	
+00005514	.text:__mingw_pformat+123	movsxd  rdx, ds:(jpt_7FF72EE44ADA - 7FF72EE4A3C0h)[r12+rdx*4]	RDX=FFFFFFFFFFFFA899                    	
+00005514	.text:__mingw_pformat+127	add     rdx, r12                	RDX=00007FF72EE44C59 AF=0 SF=0          	
+00005514	.text:__mingw_pformat+12A	jmp     rdx; switch jump        	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44C59	sub     r11d, 2; jumptable 00007FF72EE44ADA case 115	R11=00000000FFFFFFFE PF=0 AF=1 SF=1     	
+00005514	.text:__mingw_pformat+2AD	cmp     r11d, 1                 	CF=0 AF=0                               	
+00005514	.text:__mingw_pformat+2B1	ja      loc_7FF72EE4525D        	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE4525D	mov     rcx, [rbp+0]; Str       	RCX=00007FF72EE4A01A                    	
+00005514	.text:__mingw_pformat+8B1	lea     rdx, [rsp+0E8h+Stream]  	RDX=000000ECFD7FFB10                    	
+00005514	.text:__mingw_pformat+8B6	add     rbp, 8                  	RBP=000000ECFD7FFC00 PF=1 AF=1 SF=0     	
+00005514	.text:__mingw_pformat+8BA	mov     rbx, r13                	RBX=00007FF72EE4A02F                    	
+00005514	.text:__mingw_pformat+8BD	call    __pformat_puts          	RSP=000000ECFD7FFA98                    	
+00005514	.text:__pformat_puts    	push    rsi                     	RSP=000000ECFD7FFA90                    	
+00005514	.text:__pformat_puts+1  	push    rbx                     	RSP=000000ECFD7FFA88                    	
+00005514	.text:__pformat_puts+2  	sub     rsp, 28h                	RSP=000000ECFD7FFA60 AF=0               	
+00005514	.text:__pformat_puts+6  	lea     rax, aNull; \"(null)\"  	RAX=00007FF72EE4A3A0                    	
+00005514	.text:__pformat_puts+D  	test    rcx, rcx                	PF=0                                    	
+00005514	.text:__pformat_puts+10 	mov     rsi, rdx                	RSI=000000ECFD7FFB10                    	
+00005514	.text:__pformat_puts+13 	mov     edx, [rdx+10h]; MaxCount	RDX=00000000FFFFFFFF                    	
+00005514	.text:__pformat_puts+16 	cmovnz  rax, rcx                	RAX=00007FF72EE4A01A                    	
+00005514	.text:__pformat_puts+1A 	mov     rbx, rax                	RBX=00007FF72EE4A01A                    	
+00005514	.text:__pformat_puts+1D 	mov     rcx, rax; Str           	                                        	
+00005514	.text:__pformat_puts+20 	test    edx, edx                	PF=1 SF=1                               	
+00005514	.text:__pformat_puts+22 	js      short loc_7FF72EE42D60  	                                        	
+00005514	.text:__pformat_puts:loc_7FF72EE42D60	call    strlen                  	RSP=000000ECFD7FFA58                    	
+00005514	.text:strlen            	jmp     cs:__imp_strlen; msvcrt 	RAX=0000000000000007 RCX=FFFF8008D11B5FE6 RDX=5F6B636568630064 RSP=000000ECFD7FFA60 R8=7EFEFEFEFEFEFEFF R9=DE6A62646761FF63 R11=8101010101010100 EFL=00000244 ZF=1 SF=0	
+00005514	.text:__pformat_puts+45 	jmp     short loc_7FF72EE42D49  	EFL=00000246                            	
+00005514	.text:__pformat_puts:loc_7FF72EE42D49	mov     r8, rsi                 	R8=000000ECFD7FFB10                     	
+00005514	.text:__pformat_puts+2C 	mov     edx, eax                	RDX=0000000000000007                    	
+00005514	.text:__pformat_puts+2E 	mov     rcx, rbx                	RCX=00007FF72EE4A01A                    	
+00005514	.text:__pformat_puts+31 	add     rsp, 28h                	RSP=000000ECFD7FFA88 ZF=0               	
+00005514	.text:__pformat_puts+35 	pop     rbx                     	RBX=00007FF72EE4A02F RSP=000000ECFD7FFA90	
+00005514	.text:__pformat_puts+36 	pop     rsi                     	RSI=00007FF72EE4A02E RSP=000000ECFD7FFA98	
+00005514	.text:__pformat_puts+37 	jmp     __pformat_putchars      	                                        	
+00005514	.text:__pformat_putchars	push    rdi                     	RSP=000000ECFD7FFA90                    	
+00005514	.text:__pformat_putchars+1	push    rsi                     	RSP=000000ECFD7FFA88                    	
+00005514	.text:__pformat_putchars+2	push    rbx                     	RSP=000000ECFD7FFA80                    	
+00005514	.text:__pformat_putchars+3	sub     rsp, 20h                	RSP=000000ECFD7FFA60                    	
+00005514	.text:__pformat_putchars+7	mov     eax, [r8+10h]           	RAX=00000000FFFFFFFF                    	
+00005514	.text:__pformat_putchars+B	mov     edi, eax                	RDI=00000000FFFFFFFF                    	
+00005514	.text:__pformat_putchars+D	cmp     edx, eax                	CF=1 PF=0 AF=1                          	
+00005514	.text:__pformat_putchars+F	mov     rsi, rcx                	RSI=00007FF72EE4A01A                    	
+00005514	.text:__pformat_putchars+12	mov     rbx, r8                 	RBX=000000ECFD7FFB10                    	
+00005514	.text:__pformat_putchars+15	cmovle  edi, edx                	                                        	
+00005514	.text:__pformat_putchars+18	test    eax, eax                	CF=0 PF=1 AF=0 SF=1                     	
+00005514	.text:__pformat_putchars+1A	mov     eax, [r8+0Ch]           	                                        	
+00005514	.text:__pformat_putchars+1E	cmovs   edi, edx                	RDI=0000000000000007                    	
+00005514	.text:__pformat_putchars+21	cmp     eax, edi                	PF=0                                    	
+00005514	.text:__pformat_putchars+23	jg      short loc_7FF72EE42C68  	                                        	
+00005514	.text:__pformat_putchars+25	test    edi, edi                	SF=0                                    	
+00005514	.text:__pformat_putchars+27	jz      loc_7FF72EE42D03        	                                        	
+00005514	.text:__pformat_putchars+2D	mov     dword ptr [r8+0Ch], 0FFFFFFFFh	                                        	
+00005514	.text:__pformat_putchars:loc_7FF72EE42C15	mov     eax, [rbx+8]            	RAX=0000000000006000                    	
+00005514	.text:__pformat_putchars:loc_7FF72EE42C18	mov     edi, edi                	                                        	
+00005514	.text:__pformat_putchars+3A	add     rdi, rsi                	RDI=00007FF72EE4A021 PF=1 AF=1          	
+00005514	.text:__pformat_putchars+3D	jmp     short loc_7FF72EE42C3C  	                                        	
+00005514	.text:__pformat_putchars:loc_7FF72EE42C3C	add     rsi, 1                  	RSI=00007FF72EE4A01B AF=0               	
+00005514	.text:__pformat_putchars+60	test    ah, 40h                 	PF=0                                    	
+00005514	.text:__pformat_putchars+63	jnz     short loc_7FF72EE42C4D  	                                        	
+00005514	.text:__pformat_putchars:loc_7FF72EE42C4D	movsx   ecx, byte ptr [rsi-1]; Character	RCX=0000000000000069                    	
+00005514	.text:__pformat_putchars+71	mov     rdx, [rbx]; Stream      	RDX=00007FF864A2DA30                    	
+00005514	.text:__pformat_putchars+74	test    ah, 20h                 	                                        	
+00005514	.text:__pformat_putchars+77	jz      short loc_7FF72EE42C20  	                                        	
+00005514	.text:__pformat_putchars+79	call    fputc                   	RSP=000000ECFD7FFA58                    	
+00005514	.text:fputc             	jmp     cs:__imp_fputc; msvcrt  	RAX=0000000000000069 RCX=00007FF864A2D710 RDX=0000000000000001 RSP=000000ECFD7FFA60 R8=7FFFFFFFFFFFFFFC R9=00007FF864A30500 R11=0000000000000246 EFL=00000204 PF=1	
+00005514	.text:__pformat_putchars+7E	mov     edx, [rbx+24h]          	RDX=000000000000000B EFL=00000206       	
+00005514	.text:__pformat_putchars+81	jmp     short loc_7FF72EE42C2A  	                                        	
+00005514	.text:__pformat_putchars:loc_7FF72EE42C2A	add     edx, 1                  	RDX=000000000000000C                    	
+00005514	.text:__pformat_putchars+4D	mov     [rbx+24h], edx          	                                        	
+00005514	.text:__pformat_putchars+50	cmp     rsi, rdi                	CF=1 SF=1                               	
+00005514	.text:__pformat_putchars+53	jz      loc_7FF72EE42CB9        	                                        	
+00005514	.text:__pformat_putchars+59	mov     eax, [rbx+8]            	RAX=0000000000006000                    	
+00005514	.text:__pformat_putchars:loc_7FF72EE42C3C	add     rsi, 1                  	RSI=00007FF72EE4A01C CF=0 PF=0 SF=0     	
+00005514	.text:__pformat_putchars+60	test    ah, 40h                 	                                        	
+00005514	.text:__pformat_putchars+63	jnz     short loc_7FF72EE42C4D  	                                        	
+00005514	.text:__pformat_putchars:loc_7FF72EE42C4D	movsx   ecx, byte ptr [rsi-1]; Character	RCX=000000000000006E                    	
+00005514	.text:__pformat_putchars+71	mov     rdx, [rbx]; Stream      	RDX=00007FF864A2DA30                    	
+00005514	.text:__pformat_putchars+74	test    ah, 20h                 	                                        	
+00005514	.text:__pformat_putchars+77	jz      short loc_7FF72EE42C20  	                                        	
+00005514	.text:__pformat_putchars+79	call    fputc                   	RSP=000000ECFD7FFA58                    	
+00005514	.text:fputc             	jmp     cs:__imp_fputc; msvcrt  	RAX=000000000000006E RCX=00007FF864A2D710 RDX=0000000000000001 RSP=000000ECFD7FFA60 EFL=00000204 PF=1	
+00005514	.text:__pformat_putchars+7E	mov     edx, [rbx+24h]          	RDX=000000000000000C EFL=00000206       	
+00005514	.text:__pformat_putchars+81	jmp     short loc_7FF72EE42C2A  	                                        	
+00005514	.text:__pformat_putchars:loc_7FF72EE42C2A	add     edx, 1                  	RDX=000000000000000D PF=0               	
+00005514	.text:__pformat_putchars+4D	mov     [rbx+24h], edx          	                                        	
+00005514	.text:__pformat_putchars+50	cmp     rsi, rdi                	CF=1 SF=1                               	
+00005514	.text:__pformat_putchars+53	jz      loc_7FF72EE42CB9        	                                        	
+00005514	.text:__pformat_putchars+59	mov     eax, [rbx+8]            	RAX=0000000000006000                    	
+00005514	.text:__pformat_putchars:loc_7FF72EE42C3C	add     rsi, 1                  	RSI=00007FF72EE4A01D CF=0 PF=1 SF=0     	
+00005514	.text:__pformat_putchars+60	test    ah, 40h                 	PF=0                                    	
+00005514	.text:__pformat_putchars+63	jnz     short loc_7FF72EE42C4D  	                                        	
+00005514	.text:__pformat_putchars:loc_7FF72EE42C4D	movsx   ecx, byte ptr [rsi-1]; Character	RCX=0000000000000076                    	
+00005514	.text:__pformat_putchars+71	mov     rdx, [rbx]; Stream      	RDX=00007FF864A2DA30                    	
+00005514	.text:__pformat_putchars+74	test    ah, 20h                 	                                        	
+00005514	.text:__pformat_putchars+77	jz      short loc_7FF72EE42C20  	                                        	
+00005514	.text:__pformat_putchars+79	call    fputc                   	RSP=000000ECFD7FFA58                    	
+00005514	.text:fputc             	jmp     cs:__imp_fputc; msvcrt  	RAX=0000000000000076 RCX=00007FF864A2D710 RDX=0000000000000001 RSP=000000ECFD7FFA60 EFL=00000204 PF=1	
+00005514	.text:__pformat_putchars+7E	mov     edx, [rbx+24h]          	RDX=000000000000000D EFL=00000206       	
+00005514	.text:__pformat_putchars+81	jmp     short loc_7FF72EE42C2A  	                                        	
+00005514	.text:__pformat_putchars:loc_7FF72EE42C2A	add     edx, 1                  	RDX=000000000000000E PF=0               	
+00005514	.text:__pformat_putchars+4D	mov     [rbx+24h], edx          	                                        	
+00005514	.text:__pformat_putchars+50	cmp     rsi, rdi                	CF=1 PF=1 SF=1                          	
+00005514	.text:__pformat_putchars+53	jz      loc_7FF72EE42CB9        	                                        	
+00005514	.text:__pformat_putchars+59	mov     eax, [rbx+8]            	RAX=0000000000006000                    	
+00005514	.text:__pformat_putchars:loc_7FF72EE42C3C	add     rsi, 1                  	RSI=00007FF72EE4A01E CF=0 SF=0          	
+00005514	.text:__pformat_putchars+60	test    ah, 40h                 	PF=0                                    	
+00005514	.text:__pformat_putchars+63	jnz     short loc_7FF72EE42C4D  	                                        	
+00005514	.text:__pformat_putchars:loc_7FF72EE42C4D	movsx   ecx, byte ptr [rsi-1]; Character	RCX=0000000000000061                    	
+00005514	.text:__pformat_putchars+71	mov     rdx, [rbx]; Stream      	RDX=00007FF864A2DA30                    	
+00005514	.text:__pformat_putchars+74	test    ah, 20h                 	                                        	
+00005514	.text:__pformat_putchars+77	jz      short loc_7FF72EE42C20  	                                        	
+00005514	.text:__pformat_putchars+79	call    fputc                   	RSP=000000ECFD7FFA58                    	
+00005514	.text:fputc             	jmp     cs:__imp_fputc; msvcrt  	RAX=0000000000000061 RCX=00007FF864A2D710 RDX=0000000000000001 RSP=000000ECFD7FFA60 EFL=00000204 PF=1	
+00005514	.text:__pformat_putchars+7E	mov     edx, [rbx+24h]          	RDX=000000000000000E EFL=00000206       	
+00005514	.text:__pformat_putchars+81	jmp     short loc_7FF72EE42C2A  	                                        	
+00005514	.text:__pformat_putchars:loc_7FF72EE42C2A	add     edx, 1                  	RDX=000000000000000F                    	
+00005514	.text:__pformat_putchars+4D	mov     [rbx+24h], edx          	                                        	
+00005514	.text:__pformat_putchars+50	cmp     rsi, rdi                	CF=1 PF=0 SF=1                          	
+00005514	.text:__pformat_putchars+53	jz      loc_7FF72EE42CB9        	                                        	
+00005514	.text:__pformat_putchars+59	mov     eax, [rbx+8]            	RAX=0000000000006000                    	
+00005514	.text:__pformat_putchars:loc_7FF72EE42C3C	add     rsi, 1                  	RSI=00007FF72EE4A01F CF=0 SF=0          	
+00005514	.text:__pformat_putchars+60	test    ah, 40h                 	                                        	
+00005514	.text:__pformat_putchars+63	jnz     short loc_7FF72EE42C4D  	                                        	
+00005514	.text:__pformat_putchars:loc_7FF72EE42C4D	movsx   ecx, byte ptr [rsi-1]; Character	RCX=000000000000006C                    	
+00005514	.text:__pformat_putchars+71	mov     rdx, [rbx]; Stream      	RDX=00007FF864A2DA30                    	
+00005514	.text:__pformat_putchars+74	test    ah, 20h                 	                                        	
+00005514	.text:__pformat_putchars+77	jz      short loc_7FF72EE42C20  	                                        	
+00005514	.text:__pformat_putchars+79	call    fputc                   	RSP=000000ECFD7FFA58                    	
+00005514	.text:fputc             	jmp     cs:__imp_fputc; msvcrt  	RAX=000000000000006C RCX=00007FF864A2D710 RDX=0000000000000001 RSP=000000ECFD7FFA60 EFL=00000204 PF=1	
+00005514	.text:__pformat_putchars+7E	mov     edx, [rbx+24h]          	RDX=000000000000000F EFL=00000206       	
+00005514	.text:__pformat_putchars+81	jmp     short loc_7FF72EE42C2A  	                                        	
+00005514	.text:__pformat_putchars:loc_7FF72EE42C2A	add     edx, 1                  	RDX=0000000000000010 PF=0 AF=1          	
+00005514	.text:__pformat_putchars+4D	mov     [rbx+24h], edx          	                                        	
+00005514	.text:__pformat_putchars+50	cmp     rsi, rdi                	CF=1 AF=0 SF=1                          	
+00005514	.text:__pformat_putchars+53	jz      loc_7FF72EE42CB9        	                                        	
+00005514	.text:__pformat_putchars+59	mov     eax, [rbx+8]            	RAX=0000000000006000                    	
+00005514	.text:__pformat_putchars:loc_7FF72EE42C3C	add     rsi, 1                  	RSI=00007FF72EE4A020 CF=0 AF=1 SF=0     	
+00005514	.text:__pformat_putchars+60	test    ah, 40h                 	AF=0                                    	
+00005514	.text:__pformat_putchars+63	jnz     short loc_7FF72EE42C4D  	                                        	
+00005514	.text:__pformat_putchars:loc_7FF72EE42C4D	movsx   ecx, byte ptr [rsi-1]; Character	RCX=0000000000000069                    	
+00005514	.text:__pformat_putchars+71	mov     rdx, [rbx]; Stream      	RDX=00007FF864A2DA30                    	
+00005514	.text:__pformat_putchars+74	test    ah, 20h                 	                                        	
+00005514	.text:__pformat_putchars+77	jz      short loc_7FF72EE42C20  	                                        	
+00005514	.text:__pformat_putchars+79	call    fputc                   	RSP=000000ECFD7FFA58                    	
+00005514	.text:fputc             	jmp     cs:__imp_fputc; msvcrt  	RAX=0000000000000069 RCX=00007FF864A2D710 RDX=0000000000000001 RSP=000000ECFD7FFA60 EFL=00000204 PF=1	
+00005514	.text:__pformat_putchars+7E	mov     edx, [rbx+24h]          	RDX=0000000000000010 EFL=00000206       	
+00005514	.text:__pformat_putchars+81	jmp     short loc_7FF72EE42C2A  	                                        	
+00005514	.text:__pformat_putchars:loc_7FF72EE42C2A	add     edx, 1                  	RDX=0000000000000011                    	
+00005514	.text:__pformat_putchars+4D	mov     [rbx+24h], edx          	                                        	
+00005514	.text:__pformat_putchars+50	cmp     rsi, rdi                	CF=1 AF=1 SF=1                          	
+00005514	.text:__pformat_putchars+53	jz      loc_7FF72EE42CB9        	                                        	
+00005514	.text:__pformat_putchars+59	mov     eax, [rbx+8]            	RAX=0000000000006000                    	
+00005514	.text:__pformat_putchars:loc_7FF72EE42C3C	add     rsi, 1                  	RSI=00007FF72EE4A021 CF=0 AF=0 SF=0     	
+00005514	.text:__pformat_putchars+60	test    ah, 40h                 	PF=0                                    	
+00005514	.text:__pformat_putchars+63	jnz     short loc_7FF72EE42C4D  	                                        	
+00005514	.text:__pformat_putchars:loc_7FF72EE42C4D	movsx   ecx, byte ptr [rsi-1]; Character	RCX=0000000000000064                    	
+00005514	.text:__pformat_putchars+71	mov     rdx, [rbx]; Stream      	RDX=00007FF864A2DA30                    	
+00005514	.text:__pformat_putchars+74	test    ah, 20h                 	                                        	
+00005514	.text:__pformat_putchars+77	jz      short loc_7FF72EE42C20  	                                        	
+00005514	.text:__pformat_putchars+79	call    fputc                   	RSP=000000ECFD7FFA58                    	
+00005514	.text:fputc             	jmp     cs:__imp_fputc; msvcrt  	RAX=0000000000000064 RCX=00007FF864A2D710 RDX=0000000000000001 RSP=000000ECFD7FFA60 EFL=00000204 PF=1	
+00005514	.text:__pformat_putchars+7E	mov     edx, [rbx+24h]          	RDX=0000000000000011 EFL=00000206       	
+00005514	.text:__pformat_putchars+81	jmp     short loc_7FF72EE42C2A  	                                        	
+00005514	.text:__pformat_putchars:loc_7FF72EE42C2A	add     edx, 1                  	RDX=0000000000000012                    	
+00005514	.text:__pformat_putchars+4D	mov     [rbx+24h], edx          	                                        	
+00005514	.text:__pformat_putchars+50	cmp     rsi, rdi                	ZF=1                                    	
+00005514	.text:__pformat_putchars+53	jz      loc_7FF72EE42CB9        	                                        	
+00005514	.text:__pformat_putchars:loc_7FF72EE42CB9	mov     eax, [rbx+0Ch]          	RAX=00000000FFFFFFFF                    	
+00005514	.text:__pformat_putchars+DC	lea     edx, [rax-1]            	RDX=00000000FFFFFFFE                    	
+00005514	.text:__pformat_putchars+DF	mov     [rbx+0Ch], edx          	                                        	
+00005514	.text:__pformat_putchars+E2	test    eax, eax                	ZF=0 SF=1                               	
+00005514	.text:__pformat_putchars+E4	jle     short loc_7FF72EE42D0B  	                                        	
+00005514	.text:__pformat_putchars:loc_7FF72EE42D0B	add     rsp, 20h                	RSP=000000ECFD7FFA80 PF=0 SF=0          	
+00005514	.text:__pformat_putchars+12F	pop     rbx                     	RBX=00007FF72EE4A02F RSP=000000ECFD7FFA88	
+00005514	.text:__pformat_putchars+130	pop     rsi                     	RSI=00007FF72EE4A02E RSP=000000ECFD7FFA90	
+00005514	.text:__pformat_putchars+131	pop     rdi                     	RDI=0000000000006000 RSP=000000ECFD7FFA98	
+00005514	.text:__pformat_putchars+132	retn                            	RSP=000000ECFD7FFAA0                    	
+00005514	.text:__mingw_pformat+8C2	jmp     loc_7FF72EE44A84        	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A84	movzx   eax, byte ptr [rbx]     	RAX=000000000000000A                    	
+00005514	.text:__mingw_pformat+D7	add     rbx, 1                  	RBX=00007FF72EE4A030 PF=1 AF=1          	
+00005514	.text:__mingw_pformat+DB	movsx   ecx, al; Character      	RCX=000000000000000A                    	
+00005514	.text:__mingw_pformat+DE	test    ecx, ecx                	AF=0                                    	
+00005514	.text:__mingw_pformat+E0	jz      loc_7FF72EE44B70        	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A96	cmp     ecx, 25h ; '%'          	CF=1 PF=0 SF=1                          	
+00005514	.text:__mingw_pformat+E9	jnz     short loc_7FF72EE44A50  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A50	mov     edx, [rsp+0E8h+var_70]  	RDX=0000000000006000                    	
+00005514	.text:__mingw_pformat+A4	mov     esi, [rsp+0E8h+var_54]  	RSI=0000000000000012                    	
+00005514	.text:__mingw_pformat+AB	test    dh, 40h                 	CF=0 SF=0                               	
+00005514	.text:__mingw_pformat+AE	jnz     short loc_7FF72EE44A69  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A69	mov     r8, [rsp+0E8h+Stream]   	R8=00007FF864A2DA30                     	
+00005514	.text:__mingw_pformat+BE	and     dh, 20h                 	RDX=0000000000002000                    	
+00005514	.text:__mingw_pformat+C1	jnz     short loc_7FF72EE44AE0  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44AE0	mov     rdx, r8; Stream         	RDX=00007FF864A2DA30                    	
+00005514	.text:__mingw_pformat+133	call    fputc                   	RSP=000000ECFD7FFA98                    	
+00005514	.text:fputc             	jmp     cs:__imp_fputc; msvcrt  	RCX=00007FF864A2D710 RDX=0000000000000001 RSP=000000ECFD7FFAA0 R8=7FFFFFFFFFFFFFFC EFL=00000204 PF=1	
+00005514	.text:__mingw_pformat+138	jmp     short loc_7FF72EE44A7A  	EFL=00000206                            	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A7A	add     esi, 1                  	RSI=0000000000000013 PF=0               	
+00005514	.text:__mingw_pformat+CD	mov     [rsp+0E8h+var_54], esi  	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44A84	movzx   eax, byte ptr [rbx]     	RAX=0000000000000000                    	
+00005514	.text:__mingw_pformat+D7	add     rbx, 1                  	RBX=00007FF72EE4A031                    	
+00005514	.text:__mingw_pformat+DB	movsx   ecx, al; Character      	RCX=0000000000000000                    	
+00005514	.text:__mingw_pformat+DE	test    ecx, ecx                	PF=1 ZF=1                               	
+00005514	.text:__mingw_pformat+E0	jz      loc_7FF72EE44B70        	                                        	
+00005514	.text:__mingw_pformat:loc_7FF72EE44B70	mov     ecx, [rsp+0E8h+var_54]  	RCX=0000000000000013                    	
+00005514	.text:__mingw_pformat:loc_7FF72EE44B77	mov     eax, ecx                	RAX=0000000000000013                    	
+00005514	.text:__mingw_pformat+1C9	add     rsp, 0A8h               	RSP=000000ECFD7FFB48 ZF=0               	
+00005514	.text:__mingw_pformat+1D0	pop     rbx                     	RBX=00007FF72EE4A022 RSP=000000ECFD7FFB50	
+00005514	.text:__mingw_pformat+1D1	pop     rsi                     	RSI=000000ECFD7FFBF8 RSP=000000ECFD7FFB58	
+00005514	.text:__mingw_pformat+1D2	pop     rdi                     	RDI=0000000000000045 RSP=000000ECFD7FFB60	
+00005514	.text:__mingw_pformat+1D3	pop     rbp                     	RBP=000000ECFD7FFC20 RSP=000000ECFD7FFB68	
+00005514	.text:__mingw_pformat+1D4	pop     r12                     	RSP=000000ECFD7FFB70 R12=00007FF72EE4D048	
+00005514	.text:__mingw_pformat+1D6	pop     r13                     	RSP=000000ECFD7FFB78 R13=000002CFDD4A14D0	
+00005514	.text:__mingw_pformat+1D8	pop     r14                     	RSP=000000ECFD7FFB80 R14=0000000000000000	
+00005514	.text:__mingw_pformat+1DA	pop     r15                     	RSP=000000ECFD7FFB88 R15=000002CFDD4A1440	
+00005514	.text:__mingw_pformat+1DC	retn                            	RSP=000000ECFD7FFB90                    	
+00005514	.text:__mingw_printf+5B 	mov     ecx, 1; Ix              	RCX=0000000000000001                    	
+00005514	.text:__mingw_printf+60 	mov     ebx, eax                	RBX=0000000000000013                    	
+00005514	.text:__mingw_printf+62 	call    __acrt_iob_func         	RSP=000000ECFD7FFB88                    	
+00005514	.text:__acrt_iob_func   	push    rbx                     	RSP=000000ECFD7FFB80                    	
+00005514	.text:__acrt_iob_func+1 	sub     rsp, 20h                	RSP=000000ECFD7FFB60                    	
+00005514	.text:__acrt_iob_func+5 	mov     ebx, ecx                	RBX=0000000000000001                    	
+00005514	.text:__acrt_iob_func+7 	call    __iob_func_0            	RSP=000000ECFD7FFB58                    	
+00005514	.text:__iob_func_0      	jmp     cs:__imp___iob_func; msvcrt	RAX=00007FF864A2DA00 RSP=000000ECFD7FFB60 EFL=00000204	
+00005514	.text:__acrt_iob_func+C 	mov     ecx, ebx                	EFL=00000206                            	
+00005514	.text:__acrt_iob_func+E 	lea     rdx, [rcx+rcx*2]        	RDX=0000000000000003                    	
+00005514	.text:__acrt_iob_func+12	shl     rdx, 4                  	RDX=0000000000000030                    	
+00005514	.text:__acrt_iob_func+16	add     rax, rdx                	RAX=00007FF864A2DA30                    	
+00005514	.text:__acrt_iob_func+19	add     rsp, 20h                	RSP=000000ECFD7FFB80 PF=0               	
+00005514	.text:__acrt_iob_func+1D	pop     rbx                     	RBX=0000000000000013 RSP=000000ECFD7FFB88	
+00005514	.text:__acrt_iob_func+1E	retn                            	RSP=000000ECFD7FFB90                    	
+00005514	.text:__mingw_printf+67 	mov     rcx, rax; Stream        	RCX=00007FF864A2DA30                    	
+00005514	.text:__mingw_printf+6A 	call    _unlock_file            	RSP=000000ECFD7FFB88                    	
+00005514	.text:_unlock_file      	push    rbx                     	RSP=000000ECFD7FFB80                    	
+00005514	.text:_unlock_file+1    	sub     rsp, 20h                	RSP=000000ECFD7FFB60 PF=1               	
+00005514	.text:_unlock_file+5    	mov     rbx, rcx                	RBX=00007FF864A2DA30                    	
+00005514	.text:_unlock_file+8    	xor     ecx, ecx; Ix            	RCX=0000000000000000 ZF=1               	
+00005514	.text:_unlock_file+A    	call    __acrt_iob_func         	RSP=000000ECFD7FFB58                    	
+00005514	.text:__acrt_iob_func   	push    rbx                     	RSP=000000ECFD7FFB50                    	
+00005514	.text:__acrt_iob_func+1 	sub     rsp, 20h                	RSP=000000ECFD7FFB30 ZF=0               	
+00005514	.text:__acrt_iob_func+5 	mov     ebx, ecx                	RBX=0000000000000000                    	
+00005514	.text:__acrt_iob_func+7 	call    __iob_func_0            	RSP=000000ECFD7FFB28                    	
+00005514	.text:__iob_func_0      	jmp     cs:__imp___iob_func; msvcrt	RAX=00007FF864A2DA00 RSP=000000ECFD7FFB30 EFL=00000204	
+00005514	.text:__acrt_iob_func+C 	mov     ecx, ebx                	EFL=00000206                            	
+00005514	.text:__acrt_iob_func+E 	lea     rdx, [rcx+rcx*2]        	RDX=0000000000000000                    	
+00005514	.text:__acrt_iob_func+12	shl     rdx, 4                  	ZF=1                                    	
+00005514	.text:__acrt_iob_func+16	add     rax, rdx                	ZF=0                                    	
+00005514	.text:__acrt_iob_func+19	add     rsp, 20h                	RSP=000000ECFD7FFB50                    	
+00005514	.text:__acrt_iob_func+1D	pop     rbx                     	RBX=00007FF864A2DA30 RSP=000000ECFD7FFB58	
+00005514	.text:__acrt_iob_func+1E	retn                            	RSP=000000ECFD7FFB60                    	
+00005514	.text:_unlock_file+F    	cmp     rbx, rax                	                                        	
+00005514	.text:_unlock_file+12   	jb      short loc_7FF72EE48513  	                                        	
+00005514	.text:_unlock_file+14   	mov     ecx, 13h; Ix            	RCX=0000000000000013                    	
+00005514	.text:_unlock_file+19   	call    __acrt_iob_func         	RSP=000000ECFD7FFB58                    	
+00005514	.text:__acrt_iob_func   	push    rbx                     	RSP=000000ECFD7FFB50                    	
+00005514	.text:__acrt_iob_func+1 	sub     rsp, 20h                	RSP=000000ECFD7FFB30                    	
+00005514	.text:__acrt_iob_func+5 	mov     ebx, ecx                	RBX=0000000000000013                    	
+00005514	.text:__acrt_iob_func+7 	call    __iob_func_0            	RSP=000000ECFD7FFB28                    	
+00005514	.text:__iob_func_0      	jmp     cs:__imp___iob_func; msvcrt	RSP=000000ECFD7FFB30 EFL=00000204       	
+00005514	.text:__acrt_iob_func+C 	mov     ecx, ebx                	EFL=00000206                            	
+00005514	.text:__acrt_iob_func+E 	lea     rdx, [rcx+rcx*2]        	RDX=0000000000000039                    	
+00005514	.text:__acrt_iob_func+12	shl     rdx, 4                  	RDX=0000000000000390                    	
+00005514	.text:__acrt_iob_func+16	add     rax, rdx                	RAX=00007FF864A2DD90                    	
+00005514	.text:__acrt_iob_func+19	add     rsp, 20h                	RSP=000000ECFD7FFB50                    	
+00005514	.text:__acrt_iob_func+1D	pop     rbx                     	RBX=00007FF864A2DA30 RSP=000000ECFD7FFB58	
+00005514	.text:__acrt_iob_func+1E	retn                            	RSP=000000ECFD7FFB60                    	
+00005514	.text:_unlock_file+1E   	cmp     rax, rbx                	                                        	
+00005514	.text:_unlock_file+21   	jnb     short loc_7FF72EE48528  	                                        	
+00005514	.text:_unlock_file:loc_7FF72EE48528	and     dword ptr [rbx+18h], 0FFFF7FFFh	PF=0                                    	
+00005514	.text:_unlock_file+3F   	xor     ecx, ecx; Ix            	RCX=0000000000000000 PF=1 ZF=1          	
+00005514	.text:_unlock_file+41   	call    __acrt_iob_func         	RSP=000000ECFD7FFB58                    	
+00005514	.text:__acrt_iob_func   	push    rbx                     	RSP=000000ECFD7FFB50                    	
+00005514	.text:__acrt_iob_func+1 	sub     rsp, 20h                	RSP=000000ECFD7FFB30 ZF=0               	
+00005514	.text:__acrt_iob_func+5 	mov     ebx, ecx                	RBX=0000000000000000                    	
+00005514	.text:__acrt_iob_func+7 	call    __iob_func_0            	RSP=000000ECFD7FFB28                    	
+00005514	.text:__iob_func_0      	jmp     cs:__imp___iob_func; msvcrt	RAX=00007FF864A2DA00 RSP=000000ECFD7FFB30 EFL=00000204	
+00005514	.text:__acrt_iob_func+C 	mov     ecx, ebx                	EFL=00000206                            	
+00005514	.text:__acrt_iob_func+E 	lea     rdx, [rcx+rcx*2]        	RDX=0000000000000000                    	
+00005514	.text:__acrt_iob_func+12	shl     rdx, 4                  	ZF=1                                    	
+00005514	.text:__acrt_iob_func+16	add     rax, rdx                	ZF=0                                    	
+00005514	.text:__acrt_iob_func+19	add     rsp, 20h                	RSP=000000ECFD7FFB50                    	
+00005514	.text:__acrt_iob_func+1D	pop     rbx                     	RBX=00007FF864A2DA30 RSP=000000ECFD7FFB58	
+00005514	.text:__acrt_iob_func+1E	retn                            	RSP=000000ECFD7FFB60                    	
+00005514	.text:_unlock_file+46   	sub     rbx, rax                	RBX=0000000000000030                    	
+00005514	.text:_unlock_file+49   	sar     rbx, 4                  	RBX=0000000000000003                    	
+00005514	.text:_unlock_file+4D   	imul    ebx, 0AAAAAAABh         	RBX=0000000000000001 CF=1 PF=0 OF=1     	
+00005514	.text:_unlock_file+53   	lea     ecx, [rbx+10h]          	RCX=0000000000000011                    	
+00005514	.text:_unlock_file+56   	add     rsp, 20h                	RSP=000000ECFD7FFB80 CF=0 OF=0          	
+00005514	.text:_unlock_file+5A   	pop     rbx                     	RBX=0000000000000013 RSP=000000ECFD7FFB88	
+00005514	.text:_unlock_file+5B   	jmp     _unlock                 	                                        	
+00005514	.text:_unlock           	jmp     cs:__imp__unlock; msvcrt	RAX=0000000000000000 RCX=0000000000000000 RDX=000002CFDD040000 RSP=000000ECFD7FFB90 EFL=00000204 PF=1	
+00005514	.text:__mingw_printf+6F 	mov     eax, ebx                	RAX=0000000000000013 EFL=00000206       	
+00005514	.text:__mingw_printf+71 	add     rsp, 48h                	RSP=000000ECFD7FFBD8                    	
+00005514	.text:__mingw_printf+75 	pop     rbx                     	RBX=00007FF72EE4D040 RSP=000000ECFD7FFBE0	
+00005514	.text:__mingw_printf+76 	pop     rsi                     	RSI=0000000000000001 RSP=000000ECFD7FFBE8	
+00005514	.text:__mingw_printf+77 	retn                            	RSP=000000ECFD7FFBF0                    	
+00005514	.text:main+47           	mov     eax, 0                  	RAX=0000000000000000                    	
+00005514	.text:main+4C           	add     rsp, 30h                	RSP=000000ECFD7FFC20 PF=0               	
+00005514	.text:main+50           	pop     rbp                     	RBP=0000000000000001 RSP=000000ECFD7FFC28	
+00005514	.text:main+51           	retn                            	RSP=000000ECFD7FFC30                    	
+00005514	.text:__tmainCRTStartup+BA	mov     ecx, cs:managedapp      	                                        	
+00005514	.text:__tmainCRTStartup+C0	test    ecx, ecx                	PF=1 ZF=1                               	
+00005514	.text:__tmainCRTStartup+C2	jz      loc_7FF72EE41406        	                                        	
+00005514	.text:__tmainCRTStartup:loc_7FF72EE41406	mov     ecx, eax; Code          	                                        	
+00005514	.text:__tmainCRTStartup+3E8	call    exit                    	RSP=000000ECFD7FFC28                    	
